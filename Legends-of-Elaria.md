@@ -8,6 +8,8 @@
 6.  [Worlds of the Unknown](#Worlds-of-the-unknown)
 
 #  The Story of Elaria
+Elaria is a world that hosts many species and subworlds in the higher planes of 
+
 
 # Gameplay 
 
