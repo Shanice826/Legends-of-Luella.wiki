@@ -35,7 +35,7 @@ You will be able to play as your very own dragon! The dragon will come in graysc
 ## Dragon abilities 
 # Worlds of Luella
 
-## Forest Realm
+## Forest Realm (Element of Earth)
 This realm is known to be peaceful where a variety of visitors would come to explore its vast scenery and creatures. This place was once guarded by the dragon Vester who tended to the beauty, well-being, and peaceful state that it is known to be. 
 
 ### 1. Shady Crystals/Tutorial World
@@ -67,7 +67,7 @@ Shady Crystals is the start where your player begins their journey where they wi
 10. Unknown Bears
 
 
-### 2. Solar-Lunar Forest
+### 2. Solalun Forest
 
 ![Example Scenery of dual times.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Dual%20daytime%20Scene.jpg)
 
