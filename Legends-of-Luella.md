@@ -71,9 +71,7 @@ Shady Crystals is the start where your player begins their journey where they wi
 
 ![Example Scenery of dual times.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Dual%20daytime%20Scene.jpg)
 
-The main world of the Forest Realm of Luella. This place is the most balanced of all realms as creatures of both dark and light regularly interact in peace. The creatures of this realm are known to be quite mild-mannered only attacking if they feel threatened. This realm is the home of the peaceful dragon guardian named Vester. 
-
-
+The main world of the Forest Realm of Luella. This place is the most balanced of all realms as creatures of both dark and light regularly interact in peace. 
 
 # Worlds of Dreatiros
 
