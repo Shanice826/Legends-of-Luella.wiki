@@ -20,18 +20,23 @@ The Legends of Luella is a side-scroller 2D game where players can play as their
 # Your Character
 You will be able to play as your very own dragon! The dragon will come in grayscale so you may customize the colors of your desire to make the hero or heroine you choose to be. 
 ## Types of Dragons
-1. Western Dragon - The traditional style of dragons with a bulky center and powerful wings to help them with flight. These dragons are the most balanced out of the three. They are best suited for being more defensive or offensive.
+1. Western Dragon 
 
-2. Eastern Dragon  - The oriental style of dragons who has an elegant disposition and high intellect. These types of dragons are great for relying on their magical abilities instead of their strength.
+2. Eastern Dragon  
 
-3. Serpent Dragon - 
+3. Serpent Dragon
 
-4. Wyvern Dragon - 
+4. Wyvern Dragon  
 
-5. Feathered Dragon -
+5. Feathered Dragon 
 
-6. Serpent Dragon - 
+6. Serpent Dragon 
+
+## Dragon abilities 
 # Worlds of Luella
+
+1. Tutorial World
+
 
 # Worlds of Dreatiros
 
