@@ -73,6 +73,18 @@ Shady Crystals is the start where your player begins their journey where they wi
 
 The main world of the Forest Realm of Luella. This place is the most balanced of all realms as creatures of both dark and light regularly interact in peace. 
 
+### 3.Dark Tunnels
+![Dark Tunnel Forest Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Forest%20Tunnel.jpg)
+
+### 4. Misty Grove
+
+![Example of Misty Grove's atmosphere and Vester's Caslte](https://github.com/Shanice826/Legends-of-Luella/blob/main/Dark%20Forest%20Castle.jpg)
+
+### 5. Vester's Castle
+
+![Example of the interior design of Vester's Castle.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Interior%20Castle%20Inside.jpg)
+
+
 # Worlds of Dreatiros
 
 # Worlds of the Unknown
