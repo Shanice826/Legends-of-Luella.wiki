@@ -35,8 +35,12 @@ You will be able to play as your very own dragon! The dragon will come in graysc
 ## Dragon abilities 
 # Worlds of Luella
 
-1. Tutorial World
+1. Shady Crystals/Tutorial World
 
+![An example pic of tutorial underground level](https://github.com/Shanice826/Legends-of-Luella/blob/main/Fantasy%20Cave%20Tutorial.jpg)
+
+Despite its dark sounding name, the place is quite vibrant for an underground cave that is home to a variety of creatures of bats, bears, spiders, and aquatic species who spend their time hidden away from the outside world. Although, it's considered to be peaceful it's still a host to hostile behaviors from the inhabitants that are territorial and the crumbling ceiling of the stalactites. Another hazard is some of the magical energies radiating from the crystals themselves as they are known to freeze unsuspecting trespassers in place. 
+Shady Crystals is the start where your player begins their journey where they will meet the leader of the dragon elders, Delinda. She will help you at the start of your journey instructing you how to play the game, what you need to collect, and tell you how to get to the next area. 
 
 # Worlds of Dreatiros
 
