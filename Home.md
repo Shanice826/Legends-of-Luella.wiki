@@ -1,1 +1,1 @@
-Welcome to the The-Guardians-of-Elaria wiki!
+Nothing to see here.
