@@ -57,7 +57,7 @@ This is the crossing area from Solalun Forest to get to Misty Grove this world i
 
 ### 4. Misty Grove
 
-The passage way between Solalun and Misty Grove. This area is dense with thick trees, shrubbery, dead branches of the swampy and foggy atmosphere. The folks and species that live here are to themselves and are wary of new visitors but, are wise and dependable. 
+The swamp area of the Terra Realm. This area is dense with thick trees, shrubbery, dead branches of the foggy atmosphere. The folks and species that live here are to themselves and are wary of new visitors but, are wise and dependable. 
 ### 5. Azure Grasslands.
 
 The grassy plains of the Earth realm home. 
