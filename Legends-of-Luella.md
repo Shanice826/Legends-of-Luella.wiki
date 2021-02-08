@@ -26,16 +26,16 @@ You will be able to play as your very own dragon! The dragon will come in graysc
 
 3. Serpent Dragon
 
-4. Wyvern Dragon  
+4. Wyvern Dragon [?] 
 
-5. Feathered Dragon 
+5. Feathered Dragon {?]
 
 ## Unlockable Characters [?]
 
 ## Dragon abilities 
 # Worlds of Luella
 
-## Forest Realm (Element of Earth)
+## Terra Realm (Element of Earth)
 This realm is known to be peaceful where a variety of visitors would come to explore its vast scenery and creatures. This place was once guarded by the dragon Vester who tended to the beauty, well-being, and peaceful state that it is known to be. 
 
 ### 1. Shady Crystals/Tutorial World
@@ -43,46 +43,34 @@ This realm is known to be peaceful where a variety of visitors would come to exp
 ![An example pic of tutorial underground level](https://github.com/Shanice826/Legends-of-Luella/blob/main/Fantasy%20Cave%20Tutorial.jpg)
 
 Despite its dark sounding name, the place is quite vibrant for an underground cave that is home to a variety of creatures of bats, bears, spiders, and aquatic species who spend their time hidden away from the outside world. Although, it's considered to be peaceful it's still a host to hostile behaviors from the inhabitants that are territorial and the crumbling ceiling of the stalactites. Another hazard is some of the magical energies radiating from the crystals themselves as they are known to freeze unsuspecting trespassers in place. 
-Shady Crystals is the start where your player begins their journey where they will meet the leader of the dragon guardians, Delinda. She will help you at the start of your journey instructing you how to play the game, what you need to collect, and tell you how to get to the next area from the water portal.
-## Monsters
-
-1. Sombra Bats
-
-2. Crystal Bears
-
-3. Giant Spiders
-
-4. Lightbeam Fish
-
-5. Razorteeth Fish
-
-6. Stagacilite
-
-7. Crystals
-
-8. Unknown Bats
-
-9. Unknown Spiders
-
-10. Unknown Bears
-
+Shady Crystals is the start where your player begins their journey where they will meet the leader of the dragon guardians, Delinda. She will help you at the start of your journey instructing you how to play the game, what you need to collect and tell you how to get to the next area from the water portal.
 
 ### 2. Solalun Forest
 
 ![Example Scenery of dual times.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Dual%20daytime%20Scene.jpg)
 
-The main world of the Forest Realm of Luella. This place is the most balanced of all realms as creatures of both dark and light regularly interact in peace. 
+A place where the sun and moon coexist next to each other the goddess's view on the life of peace and balance. The creatures in Solalun interact with each other peacefully however, since the unknown legion and its monsters have spread it's anything but that. Here the hero or heroine must work with the inhabitants who are hiding to stop the chaos that has taken over. 
 
-### 3.Dark Tunnels
+### 3. Dark Tunnels
 ![Dark Tunnel Forest Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Forest%20Tunnel.jpg)
+This is the crossing area from Solalun Forest to get to Misty Grove this world is much darker filled with thick and dense trees where creatures that dwell in the tunnels come out to hunt and find territory. 
 
 ### 4. Misty Grove
 
-![Example of Misty Grove's atmosphere and Vester's Caslte](https://github.com/Shanice826/Legends-of-Luella/blob/main/Dark%20Forest%20Castle.jpg)
+The passage way between Solalun and Misty Grove. This area is dense with thick trees, shrubbery, dead branches of the swampy and foggy atmosphere. The folks and species that live here are to themselves and are wary of new visitors but, are wise and dependable. 
+### 5. Azure Grasslands.
 
-### 5. Vester's Castle
+The grassy plains of the Earth realm home. 
+
+### 6. Vester's Castle
 
 ![Example of the interior design of Vester's Castle.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Interior%20Castle%20Inside.jpg)
+
+## Sky Realm (Element of Air)
+
+## Aqua Realm (Element of Water)
+
+## Inferno Realm (Element of Fire)
 
 
 # Worlds of Dreatiros
