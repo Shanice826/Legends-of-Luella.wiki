@@ -12,7 +12,7 @@ Welcome to the Legends of Luella Wiki page here you will find information about 
 
 #  The Story of Luella
 Luella is a world that is the home to many different creatures and realms all ruled and protected by the goddess Luella who had kept everything in balance from the once loathsome, tyrannical, and lustful legion of the God Ormarr who desired to possess her world. In order to stop the threat and to protect her world, the goddess had created a species known as dragons to be the sole guardians of Elaria blessing them with magical talents from their breath and the ability to fly. For many years dragons had fought against the legion to return to balance forcing the god Ormarr to his domain not to heard from again with Elaria becoming safe. Luella's most powerful dragons had become the elders of the realms with the sole leader Delinda to teach the new generations of dragons of their past. However, 3,000 years later the balance had been tipped starting with the goddess Luella disappearing leaving the world open to hostile enemies taking over. The strongest guardian dragons had set off to find the goddess but none have returned leaving only the aging Delinda to fend off the Unknown legion off. 
-Delinda being the leader realizing that she could not hold off the new threat retreated to the underground cave known as, Shady Crystals where the hostile legion overruns the world, Luella. The only hope that the world Luella can rest on is the new generation of dragons blessed with their own unique abilities must fight to return the order of the world to save the dragon guardians and their goddess.
+Delinda being the leader realizing that she could not hold off the new threat retreated to the underground cave known as, Shady Crystals where the hostile legion overruns the world, Luella. The other dragons that tried to fight without their guardian elders ended up disappearing or dying for their cause leaving the other creatures to try to preserve their homes but realized they couldn't hold the unknown legion off. They ended up resorting to hiding or making deals with the unknown legion's bosses to save their lives. Seeing the mass destruction Luella's attendant Light had created a plan with the other attendants to summon a soul to make a special dragon stop their world from dwindling into chaos. 
 # Gameplay 
 The Legends of Luella is a 2D art game where players can play as their own dragon to fight against the threat of the Unknown with their choice of powers and abilities. Players will also have the ability to customize their dragon with their color choice and have the option to have a pet to follow them on their adventure throughout the worlds of Luella, Dreatiros, and the Unknown. The player will start in the world known as Rebirth Realm where they will begin their journey with learning the basic fundamentals of the game from one of the goddesses ’ attendants, Light. There Light will explain to the player their past and the current state of the world.
 After the tutorial session Light will then teleport the player to Shady Crystals where they will meet the dragon guardian leader, Delinda. 
@@ -41,7 +41,6 @@ The player can play as their very own dragon! The dragon will come in grayscale 
 * Earth
 * Light
 * Dark
-
 
 # Worlds of Luella
 
@@ -72,8 +71,6 @@ This is the crossing area from Solalun Forest to get to Misty Grove this world i
 The swamp area of the Terra Realm. This area is dense with thick trees, shrubbery, dead branches of the foggy atmosphere. The folks and species that live here are to themselves and are wary of new visitors but, are wise and dependable. 
 
 ### 5. Azure Grasslands
-
-
 
 
 ### 6. Vester's Castle
