@@ -19,6 +19,7 @@ After the tutorial session Light will then teleport the player to Shady Crystals
 # Your Character
 The player can play as their very own dragon! The dragon will come in grayscale so they may customize the colors of your desire to make the hero or heroine they desire to be. Each dragon type has its own unique stats based upon its strength, defense, intellect, wisdom, and agility. The player may also choose where they want to allocate starter stats as well. Power type of abilities is not restricted by the type of dragon the player chooses. 
 ## Types of Dragons
+
 *  Western Dragon - 
 
 *  Eastern Dragon - 
@@ -32,6 +33,7 @@ The player can play as their very own dragon! The dragon will come in grayscale 
 ## Unlockable Types [?]
 
 *  Undead Dragon
+*  Mech Dragon
 
 ## Dragon abilities 
 
