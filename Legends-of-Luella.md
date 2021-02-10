@@ -11,7 +11,7 @@ Welcome to the Legends of Luella Wiki page here you will find information about 
 6.  [Worlds of the Unknown](#Worlds-of-the-unknown)
 
 #  The Story of Luella
-Luella is a world that is the home to many different creatures and realms all ruled and protected by the goddess Luella who had kept everything in balance from the once loathsome, tyrannical, and lustful legion of the God Ormarr who desired to possess her world. In order to stop the threat and to protect her world, the goddess had created a species known as dragons to be the sole guardians of Elaria blessing them with magical talents from their breath and the ability to fly. For many years dragons had fought against the legion to return to balance forcing the god Ormarr to his domain not to heard from again with Elaria becoming safe. Luella's most powerful dragons had become the elders of the realms with the sole leader Delinda to teach the new generations of dragons of their past. However, 3,000 years later the balance had been tipped starting with the goddess Luella disappearing leaving the world open to hostile enemies taking over. The strongest guardian dragons had set off to find the goddess but none have returned leaving only the aging Delinda to fend off the Unknown legion off. 
+Luella is a world that is the home to many different creatures and realms all ruled and protected by the goddess Luella who had kept everything in balance from the once loathsome, tyrannical, and lustful legion of the God Ormarr who desired to possess her world. In order to stop the threat and to protect her world, the goddess had created a species known as dragons to be the sole guardians of Luella blessing them with magical talents from their breath and the ability to fly. For many years dragons had fought against the legion to return to balance forcing the god Ormarr to his domain not to heard from again with Elaria becoming safe. Luella's most powerful dragons had become the elders of the realms with the sole leader Delinda to teach the new generations of dragons of their past. However, 3,000 years later the balance had been tipped starting with the goddess Luella disappearing leaving the world open to hostile enemies taking over. The strongest guardian dragons had set off to find the goddess but none have returned leaving only the aging Delinda to fend off the Unknown legion off. 
 Delinda being the leader realizing that she could not hold off the new threat retreated to the underground cave known as, Shady Crystals where the hostile legion overruns the world, Luella. The other dragons that tried to fight without their guardian elders ended up disappearing or dying for their cause leaving the other creatures to try to preserve their homes but realized they couldn't hold the unknown legion off. They ended up resorting to hiding or making deals with the unknown legion's bosses to save their lives. Seeing the mass destruction Luella's attendant Light had created a plan with the other attendants to summon a soul to make a special dragon stop their world from dwindling into chaos. 
 # Gameplay 
 The Legends of Luella is a 2D art game where players can play as their own dragon to fight against the threat of the Unknown with their choice of powers and abilities. Players will also have the ability to customize their dragon with their color choice and have the option to have a pet to follow them on their adventure throughout the worlds of Luella, Dreatiros, and the Unknown. The player will start in the world known as Rebirth Realm where they will begin their journey with learning the basic fundamentals of the game from one of the goddesses ’ attendants, Light. There Light will explain to the player their past and the current state of the world.
@@ -49,6 +49,50 @@ The player can play as their very own dragon! The dragon will come in grayscale 
 ![Rebirth Realm Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Rebirth%20Realm%20Example.PNG)
 
 This is where the player will meet the goddess's arch-attendant Light. Here he will explain to the player what's going on with the world, let the player create their character, stats and powers. Light will also teach the player how to move around in the game, what to collect and how to fight in combat. Once the tutorial is over Light will then tell the player to exit through the water portal where he will send him to Delinda in Shady Crystals. 
+
+### Dialogue of Rebirth Realm
+
+    Player: “Ugh...” 
+    The player says while being surrounded by a white lite in front of them. 
+    Player: “It feels as if something ran me over bagging me against my head...” 
+    They look around and see nothing else but the white fog that surrounds them.
+    Player: “...Where am I? What am I?”
+    A white sphere glowing in blue flying with four feather wings appears in front of the player.
+    Light: “You’ve awakened, good. I was afraid that the spell would have destroyed your spirit.”
+    Player: “My spirit? What are you talking about? I was in town minding my own business when these bizarre monsters came in and started destroying 
+    everything in their path!”
+    Light: “Is that all you remember, spirit?”
+    Player: “No, I had tried to fight them off the best I could with the others but, the next thing I had known I was on my back with one of those things 
+    on top of me screaming at me. That’s it...Wait, you keep calling me ‘spirit’...does this mean?”
+    Light: “Yes. I won’t go into details of your death as they are not relevant as there are more important matters that need to be dealt with. You see 
+    those creatures that you’ve seen aren’t from Dreatiros or any of the other worlds that we know in the universe.”
+    Player: “They aren’t? I had always thought the god Ormarr was always a looming threat.”
+    Light: “Ormarr is no longer in Dreatiros he is missing too.”
+    Player: “What?!”
+    Light: “It seems that whatever is threatening both worlds wants to gain nothing but the pure satisfaction of mindless destruction for the sake of it. 
+    Possibly have the desire to destroy the harmony of the universe either way it must be stopped.”
+    Player: “But what can I do about it? I’m not a dragon or a guardian. I don’t even think...I’m even anything right now.”
+    Light: “You are just a spirit but, we will create a corporal body of a dragon for you to fight them off.”
+    Player: “Y-You’re kidding? I have no idea how to fight, use magic, or anything at all! I was a shop attendant trying to defend myself!”
+    Light: “Are you sure about that? You had seemed worried about the owner and his young getting out of harm’s way.”
+    Player: “...”
+    Light: “Your sacrificial nature and willingness to protect others is the type of spirit we need to restore our world the way it once was and to find 
+    the goddess Luella, the dragon guardians, and the lost dragons. I will show you how to use your powers and guide you the best way I can throughout 
+    your journey.”
+    Player: “I guess but, I don’t understand why you and the other attendants can’t fight these monsters with us. You seem to have a lot more power than 
+    us and the dragons.”
+    Light: “Our powers are limited by the goddess Luella and we cannot directly interfere with mortals affairs. We may only guide you as Luella’s 
+    attendants.  Trust me when I say, I want to fight along with you and bring order back and to save our lady but, I and the others cannot. Now, why 
+    don’t we start creating your body so you may be on your way?”
+The player can go through the options of picking the type of dragon they want to choose, color scheme, powers, and abilities. Light will explain the attributes, advantages, and disadvantages of each power when the player selects the dragon and powers.
+
+    Dialogue when the player selects a dragon type:
+
+
+
+
+
+
 
 ## Terra Realm (Element of Earth)
 This realm is known to be peaceful where a variety of visitors would come to explore its vast scenery and creatures. This place was once guarded by the dragon Vester who tended to the beauty, well-being, and peaceful state that it is known to be. 
