@@ -44,10 +44,16 @@ The player can play as their very own dragon! The dragon will come in grayscale 
 
 # Worlds of Luella
 
+## Rebirth Realm (Middle ground of the mortal world and the afterlife)
+
+![Rebirth Realm Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Rebirth%20Realm%20Example.PNG)
+
+This is where the player will meet the goddess's arch-attendant Light. Here he will explain to the player what's going on with the world, let the player create their character, stats and powers. Light will also teach the player how to move around in the game, what to collect and how to fight in combat. Once the tutorial is over Light will then tell the player to exit through the water portal where he will send him to Delinda in Shady Crystals. 
+
 ## Terra Realm (Element of Earth)
 This realm is known to be peaceful where a variety of visitors would come to explore its vast scenery and creatures. This place was once guarded by the dragon Vester who tended to the beauty, well-being, and peaceful state that it is known to be. 
 
-### 1. Shady Crystals/Tutorial World
+### 1. Shady Crystals
 
 ![An example pic of tutorial underground level](https://github.com/Shanice826/Legends-of-Luella/blob/main/Fantasy%20Cave%20Tutorial.jpg)
 
