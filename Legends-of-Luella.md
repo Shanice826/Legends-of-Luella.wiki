@@ -54,7 +54,7 @@ This is where the player will meet the goddess's arch-attendant Light. Here he w
 ### Dialogue of Rebirth Realm
 
     Player: “Ugh...” 
-    The player says while being surrounded by a white lite in front of them. 
+    The player says while being surrounded by a white light in front of them. 
     Player: “It feels as if something ran me over bagging me against my head...” 
     They look around and see nothing else but the white fog that surrounds them.
     Player: “...Where am I? What am I?”
