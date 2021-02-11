@@ -87,7 +87,7 @@ This is where the player will meet the goddess's arch-attendant Light. Here he w
     don’t we start creating your body so you may be on your way?”
 The player can go through the options of picking the type of dragon they want to choose, color scheme, powers, and abilities. Light will explain the attributes, advantages, and disadvantages of each power when the player selects the dragon and powers.
 
-    Dialogue when the player selects a dragon type:
+Dialogue when the player selects a dragon type:
 
 
     *Player chooses Serpentine.
@@ -96,9 +96,14 @@ The player can go through the options of picking the type of dragon they want to
     when least expected. They are normally from the Aquatic Realm for their love of swimming in the oceans, rivers, and lakes. But no creature is perfect 
     while they may be naturally quick they are not the best at defense and pursuing head-on attacks.
 
-*Player chooses Cloudtor
+Next dragon.
 
-Light: “The Cloudtor dragons much like the Serpentine have an elongated body however, where the Serpentine is wise the Cloudtor is gifted with high intellect being able to use strong magical attacks to destroy enemies. Cloudtor dragons are usually in the sky realm blessed with feathered wings to explore the highest of mountains and the heavens of that realm. While they may be highly intelligent they are not best when fighting head-on and need to stay in rage from attacks.
+    *Player chooses Cloudtor
+
+    Light: “The Cloudtor dragons much like the Serpentine have an elongated body however, where the Serpentine is wise the Cloudtor is gifted with high 
+    intellect being able to use strong magical attacks to destroy enemies. Cloudtor dragons are usually in the sky realm blessed with feathered wings to 
+    explore the highest of mountains and the heavens of that realm. While they may be highly intelligent they are not best when fighting head-on and need 
+    to stay in rage from attacks.
 
 
 
