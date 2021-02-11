@@ -1,7 +1,7 @@
 #  Legends of Luella Wiki
 ![Logo of Legends of Luella](https://github.com/Shanice826/Legends-of-Luella/blob/main/Legends%20of%20Luella.png)
 
-Welcome to the Legends of Luella Wiki page here you will find information about the gameplay, mechanics, storyline, and other features that will be added in the future! Feel free to use this page as a reference.
+Welcome to the Legends of Luella Wiki page here you will find information about the gameplay, mechanics, storyline, and other features that will be added in the future! Feel free to use this page as a reference. This wiki is best viewed on laptops and desktops.
 # Table of Contents
 1.  [The Story of Luella](#The-Story-of-Luella)
 2.  [Gameplay](#Gameplay-)
