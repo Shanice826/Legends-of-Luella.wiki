@@ -20,13 +20,13 @@ After the tutorial session Light will then teleport the player to Shady Crystals
 The player can play as their very own dragon! The dragon will come in grayscale so they may customize the colors of your desire to make the hero or heroine they desire to be. Each dragon type has its own unique stats based upon its strength, defense, intellect, wisdom, and agility. The player may also choose where they want to allocate starter stats as well. Power type of abilities is not restricted by the type of dragon the player chooses. 
 ## Types of Dragons
 
-*  Hatian - 
+*  **Westros**[?] - 
 
-*  Serpentine - 
+*  **Serpentine** - 
 
-*  Wyvern Dragon [?] 
+*  **Salamander**[?] 
 
-*  Cloudtors {?]
+*  **Cloudtors** 
 
 ## Unlockable Types [?]
 
@@ -88,6 +88,13 @@ This is where the player will meet the goddess's arch-attendant Light. Here he w
 The player can go through the options of picking the type of dragon they want to choose, color scheme, powers, and abilities. Light will explain the attributes, advantages, and disadvantages of each power when the player selects the dragon and powers.
 
     Dialogue when the player selects a dragon type:
+
+
+    *Player chooses Serpentine.
+
+    Light: “The Serpentine dragons are known for their long and slender body with naturally high agility they have the unique ability to strike enemies 
+    when least expected. They are normally from the Aquatic Realm for their love of swimming in the oceans, rivers, and lakes. But no creature is perfect 
+    while they may be naturally quick they are not the best at defense and pursuing head-on attacks.
 
 
 
