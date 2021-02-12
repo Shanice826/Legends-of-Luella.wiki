@@ -105,11 +105,12 @@ Next dragon.
     explore the highest of mountains and the heavens of that realm. While they may be highly intelligent they are not best when fighting head-on and need 
     to stay in rage from attacks.
 
+Next dragon.
 
     *Player chooses (____)
 
     Light: “The (____) dragons are known for their stocky body and strong wings being able to able to withstand physical attacks without taking a lot of 
-    damage. They are noble and grounded in their nature and are usually found in the Terra Realm of the forest, mountains, grasslands and the swamps. 
+    damage. They are noble and grounded in their nature and are usually found in the Terra Realm of the forest, mountains, grasslands, and the swamps. 
     While they are good at physical defense they have a harder time resisting magical attacks compared to the Serpentine dragons.
 
 
