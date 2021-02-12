@@ -117,9 +117,9 @@ Next dragon.
 
    *Player chooses (____)[Needs more work.]
 
-   Light: “The (___) dragons are known for being quick on their feet and striking at a fast rate compared to the other dragons. Their agility helps them 
-   in combat making them great at offensive combats. The (____) are normally found in the Inferno realm of volcanoes, and underground caves. While the 
-   (___) may have an offensive advantage they are not the best in resisting magical attacks much like the Cloudtor dragons. 
+    Light: “The (___) dragons are known for being quick on their feet and striking at a fast rate compared to the other dragons. Their agility helps them 
+    in combat making them great at offensive combats. The (____) are normally found in the Inferno realm of volcanoes, technological communities, and 
+    underground caves. While the (___) may have an offensive advantage they are not the best in resisting magical attacks much like the Cloudtor dragons. 
 
 
 The response that Light will say in choosing a dragon:
@@ -146,6 +146,39 @@ If the player chooses water as their power:
      its enemies. The weakness of this power is electrical attacks."
 
 If the player chooses fire as their power:
+
+     Light: "Fire is a strong power as its heat-based element is good for enhancing combat skills and offensive abilities. It can create firestorms, 
+     speed up attacks, and create objects to better assist physical combat. The weakness of this power is water attacks."
+
+If the player chooses air as their power:
+
+     Light: "Air is quite unique in itself as its cloud-based element is good at spells that require high magical damage. It can create tornados, summon 
+     lightning from the skies, and confuse its enemies with mist. The weakness of this power is earth attacks."
+
+If the player chooses earth as their power:
+
+     Light: "Earth is a stable and strong power as it uses the elements of Terra to strike down on enemies as well as creating physical defense. It can 
+     use the poison of plants to slowly suck enemy's lives, boulders to protect oneself, and use small creatures to assist them with its attacks. The 
+     weakness of this power is fire attacks."
+
+If the player chooses light as their power: [Needs work]
+
+If the player chooses dark as their power: [Needs work]
+
+Once the player chooses a power for their character:
+
+     Light: "Are you sure? You will not be able to change your powers for a very long time."
+
+If the player continues with 'yes':
+
+     Light: "Good. I will now create your new body. This will only take a second."
+
+If the player chooses 'no':
+
+     Light: "Changed your mind? Let me explain the powers to you again."
+
+After the creation of the player's dragon is on the screen Light will then instruct the player with the basic gameplay of Luella. Showing them how to move around the map, how to fight, and use basic magic skills. He will also explain HP, MP, and power trees before sending the player to the next world which is in Shady Crystals to meet Delinda, the leader of the dragon guardians. 
+     
 
 
 
