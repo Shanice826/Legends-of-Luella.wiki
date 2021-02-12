@@ -107,11 +107,52 @@ Next dragon.
 
 Next dragon.
 
-    *Player chooses (____)
+    *Player chooses (____)[Needs more work.]
 
     Light: “The (____) dragons are known for their stocky body and strong wings being able to able to withstand physical attacks without taking a lot of 
-    damage. They are noble and grounded in their nature and are usually found in the Terra Realm of the forest, mountains, grasslands, and the swamps. 
+    damage. They are noble and grounded in their nature and are usually found in the Terra Realm of the forest, mountains, grasslands, and swamps. 
     While they are good at physical defense they have a harder time resisting magical attacks compared to the Serpentine dragons.
+
+Next dragon.
+
+   *Player chooses (____)[Needs more work.]
+
+   Light: “The (___) dragons are known for being quick on their feet and striking at a fast rate compared to the other dragons. Their agility helps them 
+   in combat making them great at offensive combats. The (____) are normally found in the Inferno realm of volcanoes, and underground caves. While the 
+   (___) may have an offensive advantage they are not the best in resisting magical attacks much like the Cloudtor dragons. 
+
+
+The response that Light will say in choosing a dragon:
+
+    Light: "Are you sure that this is the corporal body that you wish to dwell in? You will not be able to change your type for a very long time."
+
+If the player responds with 'yes':
+
+    Light: "Very well then, let's proceed to the powers that you will have when you're re-born."
+
+If the player responds with 'no': 
+
+    Light: "Changed your mind? Let me show you the dragon races you can choose from again."
+
+
+After the player has chosen a dragon type and customize their colors Light will then proceed to say the following as the player will be able to choose their powers.
+
+     Light: "Your powers will be your magical source when fighting against the Unknown legion. Much like your corporal form, there will be advantages and 
+             disadvantages to your powers."
+
+If the player chooses water as their power:
+
+     Light: "Water is a versatile power. It has the ability to heal wounds, create tidal waves, turn water into ice, and slow down the attack speed of 
+     its enemies. The weakness of this power is electrical attacks."
+
+If the player chooses fire as their power:
+
+
+
+
+   
+
+
 
 
 
