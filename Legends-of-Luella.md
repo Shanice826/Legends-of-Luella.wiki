@@ -169,6 +169,10 @@ The swamp area of the Terra Realm. This area is dense with thick trees, shrubber
 
 ## Aqua Realm (Element of Water)
 
+1. Angelic Sea
+
+![Example picture of Angelic Sea](https://github.com/Shanice826/Legends-of-Luella/blob/main/Angelic%20Sea.jpg)
+
 ## Inferno Realm (Element of Fire)
 
 
