@@ -150,6 +150,8 @@ The swamp area of the Terra Realm. This area is dense with thick trees, shrubber
 
 1. Rainbow Bridge
 
+![Example of Rainbow Bridge](https://github.com/Shanice826/Legends-of-Luella/blob/main/Rainbow%20Bridge.jpg)
+
 2. Dusky Clouds
 
 3. Diamond Heaven
