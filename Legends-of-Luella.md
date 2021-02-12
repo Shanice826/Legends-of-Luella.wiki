@@ -212,15 +212,32 @@ The screen is in black for a few seconds.
     Player: "Ow! Mmm...I swear I have a knack for getting hit on the head with everything imaginable..."
     Delinda: "Y-You're here!"
     Player: "Here? Where here?"
-The screen fades to the view of Shady Crystals with Delinda standing over the player. 
+The screen fades to the view of Shady Crystals with Delinda standing over the player: 
+
     Player: "Are you...Delinda?"
     Delinda: "Yes, don't wear it out, young one. I'm relieved to see that the attendants of Luella have heard my prayers! I didn't think they would 
     answer me let alone grant it."
     Player: "Light had said that the guardians and the other dragons have gone missing. He had snatched my soul because I had the drive to push back the 
     Unknown and created me this body."
-    Delinda: "He has the ability to create life? That's interesting. I had always known that the goddess Luella's attendants had strong magical ability 
-    but, I had never knew they had that power. Be that as it may, we don't have the time to sit around talking about the Rebirth Realm when our world is 
-    in danger. The Unknown legion and its beasts have overtaken forci
+    Delinda: "He has the ability to create life? That's interesting. I had always known that the goddess Luella's attendants had the strong magical 
+    ability 
+    but, I had never known they had that power. Be that as it may, we don't have the time to sit around talking about the Rebirth Realm when our world is 
+    in danger. As you know the world is under attack from the Unknown legion and its beasts and it's sending our world into chaos and despair at a fast 
+    rate and if it continues the world may never recover back to its original state of balance."
+    Player: "What can I do about it? I know how to fight and use magical skills but, I have no idea what to do exactly in regards to saving the world."
+    Delinda: "Start off by defeating the Unknown legion's chaotic monsters, collect the (_____) to enhance your abilities, then (____) as some places may 
+    require you to have a certain amount to enter the different sub-realms."
+    Player: "What about the guardians?"
+    Delinda: "That is another story that I will tell you when you reach the end of the Terra Realm. Be sure sure to collect the crystal hearts, as they 
+    are what keeps your health up."
+    Player: "Sure thing! Since I'm going to be tackling this Unknown force head-on why don't you come with me?"
+    Delinda: "I would love to fight alongside you but, my body isn't what it used to be. Not to mention trying to hold off the last of the world's 
+    overtake has injured me. I will show up at certain points to inform and guide you along your journey."
+
+When the player reaches the end of Shady Crystals:
+
+    Delinda: "You've made it to the end! While you were fighting and collecting stuff I had reopened the exit that I had closed off to stop the Unknown 
+    from coming in. We will go to the Terra Realm to Solalun."
 
 
 ### 2. Solalun Forest
