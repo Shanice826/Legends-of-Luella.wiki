@@ -148,6 +148,14 @@ The swamp area of the Terra Realm. This area is dense with thick trees, shrubber
 
 ## Sky Realm (Element of Air)
 
+1. Rainbow Bridge
+
+2. Dusky Clouds
+
+3. Diamond Heaven
+
+
+
 ## Aqua Realm (Element of Water)
 
 ## Inferno Realm (Element of Fire)
