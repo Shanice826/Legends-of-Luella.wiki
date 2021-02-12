@@ -204,7 +204,24 @@ This realm is known to be peaceful where a variety of visitors would come to exp
 ![An example pic of tutorial underground level](https://github.com/Shanice826/Legends-of-Luella/blob/main/Fantasy%20Cave%20Tutorial.jpg)
 
 Despite its dark sounding name, the place is quite vibrant for an underground cave that is home to a variety of creatures of bats, bears, spiders, and aquatic species who spend their time hidden away from the outside world. Although, it's considered to be peaceful it's still a host to hostile behaviors from the inhabitants that are territorial and the crumbling ceiling of the stalactites. Another hazard is some of the magical energies radiating from the crystals themselves as they are known to freeze unsuspecting trespassers in place. 
-Shady Crystals is the start where your player begins their journey where they will meet the leader of the dragon guardians, Delinda. She will help you at the start of your journey instructing you how to play the game, what you need to collect and tell you how to get to the next area from the water portal.
+Shady Crystals is the start where your player begins their journey where they will meet the leader of the dragon guardians, Delinda. She will help you at the start of your journey instructing you how to play the game, what you need to collect, and tell you how to get to the next area from the water portal.
+
+Dialogue of the player and Delinda when first arriving:
+
+The screen is in black for a few seconds.
+    Player: "Ow! Mmm...I swear I have a knack for getting hit on the head with everything imaginable..."
+    Delinda: "Y-You're here!"
+    Player: "Here? Where here?"
+The screen fades to the view of Shady Crystals with Delinda standing over the player. 
+    Player: "Are you...Delinda?"
+    Delinda: "Yes, don't wear it out, young one. I'm relieved to see that the attendants of Luella have heard my prayers! I didn't think they would 
+    answer me let alone grant it."
+    Player: "Light had said that the guardians and the other dragons have gone missing. He had snatched my soul because I had the drive to push back the 
+    Unknown and created me this body."
+    Delinda: "He has the ability to create life? That's interesting. I had always known that the goddess Luella's attendants had strong magical ability 
+    but, I had never knew they had that power. Be that as it may, we don't have the time to sit around talking about the Rebirth Realm when our world is 
+    in danger. The Unknown legion and its beasts have overtaken forci
+
 
 ### 2. Solalun Forest
 
