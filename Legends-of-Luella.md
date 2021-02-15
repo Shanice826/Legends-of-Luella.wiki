@@ -288,7 +288,13 @@ The player reaches the other side of the forest of the Lunar time to meet the si
       would listen. They had said it was just my imagination and me looking too deeply into my dreams. As a result, the Unknown had taken over our forest 
       and our world." 
       Player: "Wait, what are you talking about? Who said it was just your imagination?"
-      Ayla: "You must be joking? Your dragon guardians were the ones who told me it was nothing to worry about and that it's 
+      Ayla: "You must be joking? Your dragon guardians were the ones who told me it was nothing to worry about! In fact, one of them said it would cause 
+      panic among others and to keep it to myself. So, because they failed to listen they had allowed this catastrophe to happen. I want nothing to do 
+      with you or any other dragons! My main priority is to keep the creatures on this side safe not only from the Unknown but, from the infected 
+      creatures as well."
+      Player: "I wasn't born a dragon in my old life! I was reincarnated to be one from Luella's attendant, Light. Please, let me help you! Arpi said 
+      that (___) is on his way to destroy and harvest the rest of the forest by force."
+      Ayla: "T-That's impossible! There's no way an attendant--perhaps I was too doubtful of their power? Either way, I cannot allow you to disrupt what's going on. I must be 
 
 
 
