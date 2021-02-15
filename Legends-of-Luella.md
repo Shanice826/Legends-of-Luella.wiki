@@ -157,7 +157,7 @@ If the player chooses air as their power:
 
 If the player chooses earth as their power:
 
-     Light: "Earth is a stable and strong power as it uses the elements of Terra to strike down on enemies as well as creating physical defense. It can 
+     Light: "Earth is a stable and strong power as it uses the elements of Terra to strike down on enemies as well as creating a physical defense. It can 
      use the poison of plants to slowly suck enemy's lives, boulders to protect oneself, and use small creatures to assist them with its attacks. The 
      weakness of this power is fire attacks."
 
@@ -179,23 +179,6 @@ If the player chooses 'no':
 
 After the creation of the player's dragon is on the screen Light will then instruct the player with the basic gameplay of Luella. Showing them how to move around the map, how to fight, and use basic magic skills. He will also explain HP, MP, and power trees before sending the player to the next world which is in Shady Crystals to meet Delinda, the leader of the dragon guardians. 
      
-
-
-
-
-   
-
-
-
-
-
-
-
-
-
-
-
-
 ## Terra Realm (Element of Earth)
 This realm is known to be peaceful where a variety of visitors would come to explore its vast scenery and creatures. This place was once guarded by the dragon Vester who tended to the beauty, well-being, and peaceful state that it is known to be. 
 
@@ -204,7 +187,7 @@ This realm is known to be peaceful where a variety of visitors would come to exp
 ![An example pic of tutorial underground level](https://github.com/Shanice826/Legends-of-Luella/blob/main/Fantasy%20Cave%20Tutorial.jpg)
 
 Despite its dark sounding name, the place is quite vibrant for an underground cave that is home to a variety of creatures of bats, bears, spiders, and aquatic species who spend their time hidden away from the outside world. Although, it's considered to be peaceful it's still a host to hostile behaviors from the inhabitants that are territorial and the crumbling ceiling of the stalactites. Another hazard is some of the magical energies radiating from the crystals themselves as they are known to freeze unsuspecting trespassers in place. 
-Shady Crystals is the start where your player begins their journey where they will meet the leader of the dragon guardians, Delinda. She will help you at the start of your journey instructing you how to play the game, what you need to collect, and tell you how to get to the next area from the water portal.
+Shady Crystals is the start where your player begins their journey where they will meet the leader of the dragon guardians, Delinda. She will help you at the start of your journey instructing you how to play the game, what you need to collect and tell you how to get to the next area from the water portal.
 
 Dialogue of the player and Delinda when first arriving:
 
@@ -237,14 +220,17 @@ The screen fades to the view of Shady Crystals with Delinda standing over the pl
 When the player reaches the end of Shady Crystals:
 
     Delinda: "You've made it to the end! While you were fighting and collecting stuff I had reopened the exit that I had closed off to stop the Unknown 
-    from coming in. We will go to the Terra Realm to Solalun."
-
+    from coming in. Here you will be able to go to Solalun Forest of the Terra Realm. Be sure to talk to the locals here and each world as they are the 
+    key to helping you for pushing back the forces of the Unknown."
+    Player: "Are you coming as well?"
+    Delinda: "I will find you when you get to Vester's castle. Until then don't forget what I had told you, young one."
+The player exits through the tunnel that leads them to the next world. 
 
 ### 2. Solalun Forest
 
 ![Example Scenery of dual times.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Dual%20daytime%20Scene.jpg)
 
-A place where the sun and moon coexist next to each other the goddess's view on the life of peace and balance. The creatures in Solalun interact with each other peacefully however, since the unknown legion and its monsters have spread it's anything but that. Here the hero or heroine must work with the inhabitants who are hiding to stop the chaos that has taken over. 
+A place where the sun and moon coexist next to each other the goddess's view on the life of peace and balance. The creatures in Solalun interact with each other peacefully however, since the unknown legion and its monsters have spread it's anything but that. Here the player must work with the inhabitants who are hiding to stop the chaos that has taken over. The twin sister does Arpi and Ayla will be the locals that the players will talk with about stopping the Unknown in their world. 
 
 ### 3. Dark Tunnels
 ![Dark Tunnel Forest Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Forest%20Tunnel.jpg)
