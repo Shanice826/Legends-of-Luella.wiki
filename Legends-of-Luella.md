@@ -262,33 +262,33 @@ Character dialogue between the player and Arpi:
     come up with a plan to destroy that machine that they’re building to destroy our land.”
 After the player releases the solar animals and they return to Arpi:
 
-    Arpi: "Wonderful work! I couldn't have done this without you, (_____)! Now that all the creatures have been released and I had time to come up with a 
+    Arpi: "Wonderful work! I couldn't have done this without you, (_____)! Now that all the creatures have been released and I had time to come up 
+    with a 
     plan we can finally execute it with you being the main source to destroy that wretched machine."
+
 ****Needs to work on plan for destroying the machine*****
 
 After the player destroys the machine:
 
-   random solar creature: "The evil chains of the Unknown has been broken! We are no longer slaves to (___)! This calls for a celebration!"
-
-Everyone cheers the player's name.
-
-   Player: "Aw, guys you shouldn't! It's nothing really."
-   Arpi: "You are brave as you are humble, dragon. (_____) is right, we may be free however, the reign of the Unknown still looms in the world. (____) 
-   please see my sister, Ayla. While the solar creatures may be free the lunar creatures may suffer the same fate as we did if you don't stop it in time. 
-   I reckon that (____) may eventually catch wind of your success."
-   Player: "Of course, take care Arpi."
+      random solar creature: "The evil chains of the Unknown has been broken! We are no longer slaves to (___)! This calls for a celebration!"
+      Everyone: "Horray! Horray for (____) for breaking our chains! We're now free!!"
+      Player: "Aw, guys you shouldn't! It's nothing really."
+      Arpi: "You are brave as you are humble, dragon. (_____) is right, we may be free however, the reign of the Unknown still looms in the world. (____) 
+      please see my sister, Ayla. While the solar creatures may be free the lunar creatures may suffer the same fate as we did if you don't stop it in 
+      time. I reckon that (____) may eventually catch wind of your success."
+      Player: "Of course, take care Arpi."
 
 The player reaches the other side of the forest of the Lunar time to meet the sister, Ayala with their dialogue:
 
-   Player: "You must be Ayla, the twin sister of Arpi."
-   Arpi: "...I am dragon. What is it to you? Can't you see that I'm busy with upholding this magical forcefield?"
-   Player: "Yes, and I had come from the solar part of the forest after helping your sister push away the threat of the Unknown. She told me to see you 
-   to help--"
-   Ayla: "Help with what? The spread? It's already here, dragon. I had known that something in the distance was looming under our noses but, no one would 
-   listen. They had said it was just my imagination and me looking too deeply into my dreams. As a result, the Unknown had taken over our forest and our 
-   world." 
-   Player: "Wait, what are you talking about? Who said it was just your imagination?"
-   Ayla: "You must be joking? Your dragon guardians were the ones who told me it was nothing to worry about and that it's 
+      Player: "You must be Ayla, the twin sister of Arpi."
+      Ayla: "...I am dragon. What is it to you? Can't you see that I'm busy with upholding this magical forcefield?"
+      Player: "Yes, and I had come from the solar part of the forest after helping your sister push away the threat of the Unknown. She told me to see 
+      you to help--"
+      Ayla: "Help with what? The spread? It's already here, dragon. I had known that something in the distance was looming under our noses but, no one 
+      would listen. They had said it was just my imagination and me looking too deeply into my dreams. As a result, the Unknown had taken over our forest 
+      and our world." 
+      Player: "Wait, what are you talking about? Who said it was just your imagination?"
+      Ayla: "You must be joking? Your dragon guardians were the ones who told me it was nothing to worry about and that it's 
 
 
 
