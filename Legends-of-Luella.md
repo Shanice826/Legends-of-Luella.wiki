@@ -232,6 +232,37 @@ The player exits through the tunnel that leads them to the next world.
 
 A place where the sun and moon coexist next to each other the goddess's view on the life of peace and balance. The creatures in Solalun interact with each other peacefully however, since the unknown legion and its monsters have spread it's anything but that. Here the player must work with the inhabitants who are hiding to stop the chaos that has taken over. The twin sister does Arpi and Ayla will be the locals that the players will talk with about stopping the Unknown in their world. 
 
+Character dialogue between the player and Arpi:
+
+    Arpi: “Do my eyes deceive me? Or is it a dragon that I truly see standing in front of me?” 
+    Player:”...?”
+    Arpi: “Come now, you don’t have to hold your tongue when talking with me. I’m not one of those traitors who decided to let those monsters infest our 
+    home.”
+    Player: “Yes, I’m a dragon. Haven’t you seen one before?”
+    Arpi: “Haha! A lot of times! Ever since the dragons flew off to fight these monsters none of them returned. It has been rumored they are missing...or 
+    worse. So, seeing you as a dragon has shined a new hope within me. Although, I don’t know what more you can do as it’s just one of you and there’s a 
+    slew of the Unknown walking around as if they own us and everything they touch.”
+    Player: “That’s what I’ve heard from Delinda.”
+    Arpi: “Delinda is around? Thank goodness! I had thought she was captured with the rest! Maybe it is a good sign after all! My name is Arpi I’m one of 
+    the solar species that live here and a healer, and you are?”
+    Player: “I’m (the player’s name will be put here).”
+    Arpi: “It’s an honor to meet you! While I would love to chat I don’t think we have the time plus, the stiff lunkhead leader here has put out a search 
+    for me.” 
+    Player: “A search for you? What did you do?”
+    Arpi: “Stand my ground and told them what was right! I had refused to bow down to such an abomination! He wanted all of us to harvest food for him 
+    and his crew like a bunch of slaves only giving us scraps to survive! That’s not even mentioning the fact how they are trying to strip our lands of 
+    natural supplies by chopping down our trees, burning our soils, and contaminating our streams!” She snorts digging her hoof into the ground. “I 
+    refuse to let them destroy our habitat for their gluttonous ways!” 
+    Player: “Where are the other creatures? Are they safe or are they locked away?” 
+    Arpi: “They are around harvesting food but, they are being controlled by some strange magical device around their neck. They cannot take it off 
+    themselves. I think there’s a code that one of the guards is carrying around so if you could get that from them you could use it to free the others.”
+    Player: “And this Unknown leader roaming around here. Does he have a name?”
+    Arpi: “It’s (_____) and I’m sure that lunkhead will be heading towards the lunar part of the forest where my sister, Ayla lives at. I’m sure he’s 
+    going to do the same thing over there. For now, please free the solar creatures so I may heal them. Afterward, meet me back here so I have time to 
+    come up with a plan to destroy that machine that they’re building to destroy our land.”
+
+
+
 ### 3. Dark Tunnels
 ![Dark Tunnel Forest Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Forest%20Tunnel.jpg)
 This is the crossing area from Solalun Forest to get to Misty Grove this world is much darker filled with thick and dense trees where creatures that dwell in the tunnels come out to hunt and find territory. 
