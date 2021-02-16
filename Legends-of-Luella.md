@@ -342,7 +342,23 @@ The player leaves Solalun to the next sub-realm making their way through the tre
       
 ### 3. Dark Tunnels
 ![Dark Tunnel Forest Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Forest%20Tunnel.jpg)
-This is the crossing area from Solalun Forest to get to Misty Grove this world is much darker filled with thick and dense trees where creatures that dwell in the tunnels come out to hunt and find territory. 
+The pathway between Solalun and Misty Grove where thick trees intertwine with each other to form an unusual environment that is perfect for those who prefer to dwell in the dark without the light of the moon. Here the player will meet Creven a fox-like creature who is seen scribbling on a stone tablet with ink muttering to himself.
+Player dialogue with Crevevn who doesn't notice the player entirely as his back is turned against them and they only hear footsteps:
+
+    Creven: "Hear, hear! (___) has done an excellent job by not destroying our tunnels with us allowing us to give a portion of our magic to him in order 
+    to spare our lives! For he has done a fine job! He and his crew take over our home and stop our potion-making business and trade to fatten himself up 
+    more and to be immune to certain spells. How glorious!"
+    Player: "..."
+    Creven: "I say, what are you doing standing around here for? Can't you see that I'm brooding as I write down history for us? Don't give me a pout, 
+    you know it had to be done."
+    Player: "Who are you exactly referring to?"
+    Creven: "You fool! Can't you--!"
+
+Creven turns around to see the player standing behind him. 
+
+    Creven: "A-A-A dragon!? Here?! Alive!? This is impossible!"
+    Player: "...So I keep hearing again and again."
+    Creven: "You must excuse my manners for I have not slept in days. I have been 
 
 ### 4. Misty Grove
 
