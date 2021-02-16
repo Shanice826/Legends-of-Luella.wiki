@@ -247,7 +247,7 @@ Character dialogue between the player and Arpi:
     Player: “That’s what I’ve heard from Delinda.”
     Arpi: “Delinda is around? Thank goodness! I had thought she was captured with the rest! Maybe it is a good sign after all! My name is Arpi I’m one of 
     the solar species that live here and a healer, and you are?”
-    Player: “I’m (the player’s name will be put here).”
+    Player: “I’m (_____).”
     Arpi: “It’s an honor to meet you! While I would love to chat I don’t think we have the time plus, the stiff lunkhead leader here has put out a search 
     for me.” 
     Player: “A search for you? What did you do?”
@@ -259,7 +259,7 @@ Character dialogue between the player and Arpi:
     Arpi: “They are around harvesting food but, they are being controlled by some strange magical device around their neck. They cannot take it off 
     themselves. I think there’s a code that one of the guards is carrying around so if you could get that from them you could use it to free the others.”
     Player: “And this Unknown leader roaming around here. Does he have a name?”
-    Arpi: “It’s (_____) and I’m sure that lunkhead will be heading towards the lunar part of the forest where my sister, Ayla lives at. I’m sure he’s 
+    Arpi: “It’s Azibo and I’m sure that lunkhead will be heading towards the lunar part of the forest where my sister, Ayla lives at. I’m sure he’s 
     going to do the same thing over there. For now, please free the solar creatures so I may heal them. Afterward, meet me back here so I have time to 
     come up with a plan to destroy that machine that they’re building to destroy our land.”
 After the player releases the solar animals and they return to Arpi:
@@ -276,7 +276,7 @@ After the player destroys the machine:
       Player: "Aw, guys you shouldn't! It's nothing really."
       Arpi: "You are brave as you are humble, dragon. (_____) is right, we may be free however, the reign of the Unknown still looms in the world. (____) 
       please see my sister, Ayla. While the solar creatures may be free the lunar creatures may suffer the same fate as we did if you don't stop it in 
-      time. I reckon that (____) may eventually catch wind of your success."
+      time. I reckon that Azibo may eventually catch wind of your success."
       Player: "Of course, take care Arpi."
 
 The player reaches the other side of the forest of the Lunar time to meet the sister, Ayala with their dialogue:
@@ -294,14 +294,14 @@ The player reaches the other side of the forest of the Lunar time to meet the si
       with you or any other dragons! My main priority is to keep the creatures on this side safe not only from the Unknown but, from the infected 
       creatures as well."
       Player: "I wasn't born a dragon in my old life! I was reincarnated to be one from Luella's attendant, Light. Please, let me help you! Arpi said 
-      that (___) is on his way to destroy and harvest the rest of the forest by force."
+      that Azibo is on his way to destroy and harvest the rest of the forest by force."
       Ayla: "T-That's impossible! There's no way an attendant--perhaps I was too doubtful of their power? Either way, I cannot allow you to disrupt 
       what's going on. I must protect the rest of us from turning into those monsters."
       Player: "Ayla please, I can get rid of those monsters if you just trust me like your sister. They are going to try and harvest your resources with 
       a machine if you don't stop it."
       Ayla: "What machine? I knew they were trying to distort some of the lunar creatures for their own legion but, I had...perhaps they have done this 
       as a diversion. Tell me more about what has happened to the solar side. Don't hold your tongue."
-      Player: "The creatures were being controlled by a magical device around their neck to harvest food and resources in the land for (____). While 
+      Player: "The creatures were being controlled by a magical device around their neck to harvest food and resources in the land for Azibo. While 
       they were forcing the animals to toil and harvest they had created a machine to speed up the process. If this machine would have been around it 
       would have destroyed the forest! That's why I'm begging you to let me help you. I know you don't trust me but, if I can keep pushing the Unknown 
       back maybe I have a chance at saving Luella."
@@ -314,7 +314,7 @@ The player reaches the other side of the forest of the Lunar time to meet the si
 After the player frees the lunar creatures and destroys the machine dialogue: 
 
       Ayla: "You have proved my doubts wrong about you. I'm honored that you had helped me and the lunar creatures of Solalun as well as the solar 
-      creatures. Now, let us find this (_____) and take him down!"
+      creatures. Now, let us find this Azibo and take him down!"
 
 The player and Ayla reach the end of the forest to see nothing but smog vanish in the air with only heavy footsteps left in the ground dialogue:
 
@@ -367,8 +367,8 @@ Crevan turns around to see the player standing behind him.
     Crevan: "Nervous is just the surface of it. I have done a terrible thing, I had made a deal with those monsters in order to save my hide and our 
     home. I really didn't see any way around it! I was only doing what I had felt was necessary to protect us! I had even convinced myself that maybe 
     they would keep their word and not use us for their own selfish purposes but, I was wrong. They halted our potion-making business and trade with the 
-    other Terra Realms and forced us to make potions for their leader (___) so he could become stronger. Actually, I take that back! We had new orders in 
-    a meeting before you came here of (___) wanting us to make a big batch of potions to become invincible! How in the world can we make potions that 
+    other Terra Realms and forced us to make potions for their leader Azibo so he could become stronger. Actually, I take that back! We had new orders in 
+    a meeting before you came here of Azibo wanting us to make a big batch of potions to become invincible! How in the world can we make potions that 
     strong?! We are not gods but, they don't listen. I'm sure he just blabs on how we're supposed to know what we're doing to his crew! So, he has wants 
     us to keep working non-stop to create this impossible magic that we're not capable of! On top of that, we don't even get paid!"
     Player: "This sounds almost like what had happened in Solalun! He was using them for harvesting food."
@@ -396,17 +396,76 @@ The swamp area of the Terra Realm. This area is dense with thick trees, shrubber
 
 Player dialogue with Mazin:
 
-   Mazin: "So, the little birds were right the dragons have returned to stop the Unknown yet again. I cannot say that I feel one way or another. Did you 
-   just come from Dark Tunnels?"
-   Player: "Yeah, and Solalun too. They tell me of (___) and how he's been using them for his own personal gain to become powerful. He seems like a 
-   shifty character that's hard to catch."
-   Mazin: "I have heard what has happened to those places. Can't say I'm surprised that Crevan has tried to work out a deal with them, he's always been 
-   the sneaky little fox who had let his greed overshadow his duties. (___) has come here dealing damage as well, though he couldn't catch me because of 
-   my ability to blend in the environment but, 
+    Mazin: "So, the little birds were right the dragons have returned to stop the Unknown yet again. I cannot say that I feel one way or another. Did you 
+    just come from Dark Tunnels?"
+    Player: "Yeah, and Solalun too. They tell me of Azibo and how he's been using them for his own personal gain to become powerful. He seems like a 
+    shifty character that's hard to catch."
+    Mazin: "I have heard what has happened to those places. Can't say I'm surprised that Crevan has tried to work out a deal with them, he's always been 
+    the sneaky little fox who had let his greed overshadow his duties. Azibo has come here dealing damage as well, though he couldn't catch me because of 
+    my ability to blend in the environment. I'm not certain what he wants in a place like this, I suppose to gather some of us as pets due to our ability 
+    to withstand harsh terrains. I reckon they have some of us trapped in cages around the swamp. I must ask you to find them for my sake as they might 
+    use them for experimentation. The last thing we need is mutants walking around which would cause more fear for the other residents in the sub-realms. 
+    I must warn you to watch out for the flying insects and quicksand as they are quite dangerous to those who are unaware of our home."
+
+The dialogue after the player has found all of the swamp creatures:
+
+    Mazin: "You have freed my people from the clutches of Azibo, thank you. You are a lot tougher than I had expected I can see why Light has chosen you 
+    as Luella's hero. Take this Crystal key, I have no need for it anymore."
 
 
 ### 5. Azure Grasslands
 
+![Grassland example with mountain for Vester's castle.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Grassland%20with%20Mountain%20for%20Vester%20Castle.jpg)
+
+The player enters a world where the skies are a brilliant blue with cool crisp winds blowing in the grass. Here is an open environment where animals roam free to explore the mountains in the distances and enjoy the sunshine with cirrus clouds floating by. Here the player will find Leola a mountain lion chained against her will inside of a cage guarded by some Unknown guards. Once free, Leola will start a dialogue with the player:
+
+    Leola: "Phew! That was close! I had thought I would have been Azibo's mount for the rest of my life! Can you imagine that big self-important monster 
+    riding you giving you back problems for the rest of your life? I can! Believe me, it's not fun and I am not going to do such a thing again! You must 
+    be (____) I've heard about you through those creatures while I was locked up. From the way they had sounded they are getting really scared of you 
+    undoing their damage. I know I would be."
+    Player: "They have a lot to pay for! I have been on the run looking for Azibo, have you seen him?"
+    Leola: "Ha ha! Yes, he's towards the end of the grasslands doing what he does best, gloating in his perceived success. I would pay money to see the 
+    look on his face when you face him. Is he going to be in a real disappointment. I would be careful though, I have heard that he may be planning 
+    something when you face him.
+    Player: "Gotcha, I think I'm going to head after him."
+    Leola: "In an open terrain such as this? That would be dangerous. There is a hidden path that's blocked by some trees that should keep you out of 
+    plain-sight from Azibo. There it would be safe for you to confront him that way so he won't send a ridiculous amount of monsters to swarm you. I can 
+    tell you where it is after you free some of the other grassland creatures from bondage. Does that sound like a deal?"
+    Player: "Certainly! I will be back as soon as I can!"
+
+After the player has found all of the grassland creatures dialogue:
+
+     Leola: "Alright, a deal is a deal. Head towards the top of the grassland where you will find the secret path that should lead to Azibo. Oh, and 
+     take this Crystal key. I had heard you were collecting these to leave the Terra Realm."
+
+While the player is traveling down the secret path there is a dialogue scene with Azibo and one of the Unknown minions:
+
+      Azibo: "Whaaaaaat?! You have seen a dragon roaming around and you like the rest of them haven't done anything to stop them?! What kind of minions 
+      are you? Do you know what this could mean for all of us?"
+      Minion: "We had tried to stop them but, they are far too strong for us! Dragons are considered the guardians of this world."
+      Azibo: "They were and now they are going to come back because you all were too weak to stop them! Now I have to do damage control myself! Hand me 
+      my super potions, food, pets, and my mount!"
+      Minion: "You don't even have those things!"
+      Azibo: "Whaaaat?! What do you mean? The dragon has destroyed those things too? The nerve of them! Now I'm really mad! When this is through I'm 
+      going to rule over those animals with an iron fist! This time I won't play nice! Haha! haha!"
+
+
+When the player reaches the end of the pathway to see Azibo dialogue before the mini-boss battle:
+
+      Player: "There you are! I had thought you would have continued running away as the coward everyone calls you!"
+      Azibo: "Who me? I'm not one of those pathetic weaklings that you've faced. I'm sure I'll be more than a match for you, dragon! Speaking of which, 
+      you're not so big. Do you really think you have a chance of defeating me?"
+      Player: "If I can take down your guards and ruin your plans before you even noticed I would say I have more than a chance of defeating you, Azibo!"
+      Azibo: "Ha! Such arrogance! I'll be sure to make you disappear like the rest of your friends, I guarantee it!" 
+
+
+After the player defeats Azibo:
+
+      Azibo: "Gah!! This cannot be!! I didn't want this to come to past! All that hard work I've done ruined!!"
+      Player: "You can kiss your soulless productions goodbye! This is the end for you."
+      Azibo: "That is true but, don't forget about your other dragon friend that's waiting for you over those mountains. He'll be expecting you."
+
+Azibo's body turns into mist and he is seen no more.
 
 ### 6. Vester's Castle
 
