@@ -532,11 +532,46 @@ The player hands Vester the keys before he walks over to the gate in the back of
  
 # Sky Realm 
 
-The element of the air realm a place where inhabitants make their homes out of clouds and live in sub-realms that seem impossible. Dreamy, beautiful, and lofty is a few words to describe the Sky Realm and where the Cloudtor dragons once flew in. The guardian Era rules this world in her palace where she focuses on the magic and intellect of the realm. 
+The element of the air realm a place where inhabitants make their homes out of clouds and live in sub-realms that seem impossible. Dreamy, beautiful, and lofty are a few words to describe the Sky Realm and where the Cloudtor dragons once flew in. The guardian Era rules this world in her palace where she focuses on the magic and intellect of the realm. 
 
 1. Rainbow Bridge
 
 ![Example of Rainbow Bridge](https://github.com/Shanice826/Legends-of-Luella/blob/main/Rainbow%20Bridge.jpg)
+
+This is the bridge that is stretched out from the mountains to the rest of the Sky Realm where white clouds obscure the blue sky over the rainbow bridge that is over the ocean water. Here the player will meet Iris a white bird flying around with another bird talking among each other before noticing the player.
+
+Iris and the other bird dialogue:
+
+    Iris: "That's funny...did you feel that in the air?"
+    Bird: "Feel what?"
+    Iris: "The pressure, it feels slightly lighter than usual. I can feel it in my wings and all around my body, can't you?"
+    Bird: "Now that you've mentioned it, something does seem off but, it feels a bit good."
+    Iris: "Yeah, if only Nalani would disappear then things would return to normal."
+
+Iris sees the player approaching her:
+
+    Iris: "I think I may have found the answer to why the pressure has changed."
+    Player: "Hey, I'm (____) this must be the sky realm! It's more beautiful than I had imagined from my old life."
+    Iris: "You were not born a dragon in your previous life?"
+    Player: "No, I was reincarnated to stop the Unknown. I had just came from the Terra Realm through the gate."
+    Iris: "That explains a lot. I had thought the only way to get past the gate was by a dragon guardian?"
+    Player: "Yeah, turns out Vester was there under a mind-control device that controlling him against his will plus it had turned his body into a 
+    monstrous form before I had freed him."
+    Iris: "This is great news! If what you tell us is true then that means Era must be in the palace! And so is the rest of the dragon guardians in their 
+    own realms."
+    Bird: "It has to be true, Iris. (____) wouldn't be standing before us if they were lying."
+    Player: "You had said something about the atmosphere pressure changing? What's going on?"
+    Iris: "Before you came here the pressure of the Sky Realm has been heavy all around us with the Unknown mage Nalani's influence. While we're getting 
+    the tail end of it I wouldn't be surprised if she's trying to use our magical equipment to enhance her magical abilities. While she hasn't done 
+    anything too damaging here the infestion of her flunkies is what is the most concerning."
+    Player: "Basically take out the Unknown for a free-for-all?"
+    Iris: "Exactly. Oh, by the way, if you see any rainbow stones please collect them from those monsters we don't need them to get into Nalani's hands."
+    Player: "You got it!"
+
+After the player defeats all of the monsters and collects the rainbow stones:
+
+    Iris: "You did it, (___)! While you were doing damage control I had picked up the Crystal Key from the spot I was hiding at. Take it, you obviously 
+    deserve it."
 
 2. Dusky Skies
 
