@@ -7,8 +7,14 @@ Welcome to the Legends of Luella Wiki page here you will find information about 
 2.  [Gameplay](#Gameplay-)
 3.  [Your Character](#Your-Character)
 4.  [Worlds of Luella](#Worlds-of-Luella)
-5.  [Worlds of Dreatiros](#Worlds-of-Dreatiros)
-6.  [Worlds of the Unknown](#Worlds-of-the-unknown)
+5.  [Rebirth Realm](#Rebirth-Realm)
+6.  [Shady Crystals](#Shady-Crystals)
+7.  [Solalun Forest](#Solalun-Forest)
+8.  [Dark Tunnels](#Dark-Tunnels)
+9.  [Misty Grove](#Misty-Grove)
+10. [Azure Grasslands](#Azure-Grasslands]
+11. [Vesters Castle](#Vesters-Castle)
+  
 
 #  The Story of Luella
 Luella is a world that is the home to many different creatures and realms all ruled and protected by the goddess Luella who had kept everything in balance from the once loathsome, tyrannical, and lustful legion of the God Ormarr who desired to possess her world. In order to stop the threat and to protect her world, the goddess had created a species known as dragons to be the sole guardians of Luella blessing them with magical talents from their breath and the ability to fly. For many years dragons had fought against the legion to return to balance forcing the god Ormarr to his domain not to heard from again with Elaria becoming safe. Luella's most powerful dragons had become the elders of the realms with the sole leader Delinda to teach the new generations of dragons of their past. However, 3,000 years later the balance had been tipped starting with the goddess Luella disappearing leaving the world open to hostile enemies taking over. The strongest guardian dragons had set off to find the goddess but none have returned leaving only the aging Delinda to fend off the Unknown legion off. 
@@ -45,7 +51,7 @@ The player can play as their very own dragon! The dragon will come in grayscale 
 
 # Worlds of Luella
 
-## Rebirth Realm (Middle ground of the mortal world and the afterlife)
+## Rebirth Realm 
 
 ![Rebirth Realm Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Rebirth%20Realm%20Example.PNG)
 
@@ -179,10 +185,10 @@ If the player chooses 'no':
 
 After the creation of the player's dragon is on the screen Light will then instruct the player with the basic gameplay of Luella. Showing them how to move around the map, how to fight, and use basic magic skills. He will also explain HP, MP, and power trees before sending the player to the next world which is in Shady Crystals to meet Delinda, the leader of the dragon guardians. 
      
-## Terra Realm (Element of Earth)
+# Terra Realm (Element of Earth)
 This realm is known to be peaceful where a variety of visitors would come to explore its vast scenery and creatures. This place was once guarded by the dragon Vester who tended to the beauty, well-being, and peaceful state that it is known to be. 
 
-### 1. Shady Crystals
+## Shady Crystals
 
 ![An example pic of tutorial underground level](https://github.com/Shanice826/Legends-of-Luella/blob/main/Fantasy%20Cave%20Tutorial.jpg)
 
@@ -228,7 +234,7 @@ When the player reaches the end of Shady Crystals:
     Delinda: "I will find you when you get to Vester's castle. Until then don't forget what I had told you, young one."
 The player exits through the tunnel that leads them to the next world. 
 
-### 2. Solalun Forest
+## Solalun Forest
 
 ![Example Scenery of dual times.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Dual%20daytime%20Scene.jpg)
 
@@ -342,7 +348,7 @@ The player and Ayla reach the end of the forest to see nothing but smog vanish i
       
 The player leaves Solalun to the next sub-realm making their way through the trees that are shined by the moon's light before arriving in Dark Tunnels.
       
-### 3. Dark Tunnels
+## Dark Tunnels
 ![Dark Tunnel Forest Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Forest%20Tunnel.jpg)
 The pathway between Solalun and Misty Grove where thick trees intertwine with each other to form an unusual environment that is perfect for those who prefer to dwell in the dark without the light of the moon. Here the player will meet Crevan a fox-like creature who is seen scribbling on a stone tablet with ink muttering to himself.
 Player dialogue with Crevevn who doesn't notice the player entirely as his back is turned against them and they only hear footsteps:
@@ -388,7 +394,7 @@ After the player finds all the potion pots and contaminates them Crevan will be 
 
     Crevan: "Thanks. I have been wanting to destroy their plans for a while now. Please take this Crystal key, I'm sure it will help you along the way."
 
-### 4. Misty Grove
+## Misty Grove
 
 ![Swamp Image Placeholder](https://github.com/Shanice826/Legends-of-Luella/blob/main/Swamp%20Area.jpg)
 
@@ -413,7 +419,7 @@ The dialogue after the player has found all of the swamp creatures:
     as Luella's hero. Take this Crystal key, I have no need for it anymore."
 
 
-### 5. Azure Grasslands
+## Azure Grasslands
 
 ![Grassland example with mountain for Vester's castle.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Grassland%20with%20Mountain%20for%20Vester%20Castle.jpg)
 
@@ -467,7 +473,7 @@ After the player defeats Azibo:
 
 Azibo's body turns into mist and he is seen no more.
 
-### 6. Vester's Castle
+## Vester's Castle
 
 ![Example of the interior design of Vester's Castle.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Interior%20Castle%20Inside.jpg)
 
@@ -521,7 +527,7 @@ The player hands Vester the keys before he walks over to the gate in the back of
  
 
 
-## Sky Realm (Element of Air)
+# Sky Realm (Element of Air)
 
 1. Rainbow Bridge
 
