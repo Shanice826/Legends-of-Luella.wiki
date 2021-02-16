@@ -527,10 +527,24 @@ The player hands Vester the keys before he walks over to the gate in the back of
 
 ![Example of Rainbow Bridge](https://github.com/Shanice826/Legends-of-Luella/blob/main/Rainbow%20Bridge.jpg)
 
-2. Dusky Clouds
+2. Dusky Skies
+
+![Example of Dusky Skies.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Dusky%20Skies%20Example.jpg)
 
 3. Diamond Heaven
 
+![](https://github.com/Shanice826/Legends-of-Luella/blob/main/Starry%20Heaven.jpg)
+
+4. Nova Tears
+
+![Example of Nova Tears](https://github.com/Shanice826/Legends-of-Luella/blob/main/Nova%20Tears%20Example.jpg)
+
+5. Serenity Brillance
+
+![Example of Serenity Brillance.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Serenity%20Brillance.jpg)
+
+
+6. The palace of (_____)
 
 
 ## Aqua Realm (Element of Water)
@@ -539,9 +553,32 @@ The player hands Vester the keys before he walks over to the gate in the back of
 
 ![Example picture of Angelic Sea](https://github.com/Shanice826/Legends-of-Luella/blob/main/Angelic%20Sea.jpg)
 
+2.
+
+
+3.
+
+
+4. 
+
+
+5.
+
+
+6.
+
 ## Inferno Realm (Element of Fire)
 
+1.
 
-# Worlds of Dreatiros
+2.
+
+3.
+
+4.
+
+5.
+
+6.
 
 # Worlds of the Unknown
