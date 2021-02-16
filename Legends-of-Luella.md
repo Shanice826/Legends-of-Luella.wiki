@@ -9,6 +9,8 @@ Welcome to the Legends of Luella Wiki page here you will find information about 
 4.  [Worlds of Luella](#Worlds-of-Luella)
 5.  [Terra Realm](#Terra-Realm)
 6.  [Sky Realm](#Sky-Realm)
+7.  [Aqua Realm](#Aqua-Realm)
+8.  [Inferno Realm](#Inferno-Realm)
   
 
 #  The Story of Luella
@@ -576,8 +578,7 @@ The element of the air realm a place where inhabitants make their homes out of c
 
 6.
 
-## Inferno Realm (Element of Fire)
-
+## Inferno Realm 
 1.
 
 2.
