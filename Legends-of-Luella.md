@@ -486,6 +486,38 @@ Player dialogue and Delinda's:
         that I had rescued. I guess that's what Azibo had meant when he had told me about a dragon friend over the mountains would be expecting me."
         Delinda: "So, it seems that the other guardians didn't disappear they have been corrupted against their will. (____) you must face Vester and 
         save him. You are our only hope."
+
+The player enters the castle fighting the Unknown on their way until they come into Vester's throne room where he is standing waiting for the player snorts at them:
+
+        Vester: "You must be the little menace running around here as if you're some sort of prized superstar. Thinking you can stop everything that has 
+        happened here with a little hope and determination. But what good will that be when you're laying under rubble and dirt six-foot under?"
+
+
+After the player fights Vester and frees him from the magical device:
+
+
+        Vester: "Oh dear...wh-what happened? Where am I?"
+        Delinda: "You were under a spell, Vester. This device that was placed around your neck was controlling you and changed your body into a 
+        monstrous one. (____) has set you free."
+        Vester: "That explains why for the longest time I could not see anything but darkness in my vision. The voices in my head overpowering my own 
+        against my will. All I had remembered was Azibo chaining me down while I was defending myself then the next thing I had seen was blackness."
+        Delinda: "You are safe now. (_____) has gotten rid of Azibo and the Unknown from the Terra Realm."
+
+Vester turns to the player:
+
+        Vester: "You have fought well, young one, and rescued me from a reoccurring nightmare. I was afraid that I would never see my home or the 
+        creatures again. You have my gratitude, (______). I can imagine if this has happened to me then it must be the same with the others. I can sense 
+        that you have Crystal keys that you are carrying, correct?"
+        Player: Yes, they had given these to me so I could open the gate to the other realms."
+        Vester: "Then that is what I should do right now. Please hand me the Crystal keys, (______)."
+
+The player hands Vester the keys before he walks over to the gate in the back of the throne room with the player and Delinda following behind him where the Crystal keys float in the air glowing before the gate lights up and opens:
+
+
+       Vester: "The seal has been removed. You may pass to the next realm."
+       Delinda: "(____) you have freed the Terra realm from the Unknown legion you our thanks for that. Just be careful, as each world has its own unique 
+       challenges. If you get lost or confused please don't forget to use the menu help section. We will meet again." 
+         
  
 
 
