@@ -368,11 +368,25 @@ Crevan turns around to see the player standing behind him.
     home. I really didn't see any way around it! I was only doing what I had felt was necessary to protect us! I had even convinced myself that maybe 
     they would keep their word and not use us for their own selfish purposes but, I was wrong. They halted our potion-making business and trade with the 
     other Terra Realms and forced us to make potions for their leader (___) so he could become stronger. Actually, I take that back! We had new orders in 
-    a meeting before you came here of (___) wanting us to make a big batch of potions to become invincible! How in the world can we make a potion that 
+    a meeting before you came here of (___) wanting us to make a big batch of potions to become invincible! How in the world can we make potions that 
     strong?! We are not gods but, they don't listen. I'm sure he just blabs on how we're supposed to know what we're doing to his crew! So, he has wants 
     us to keep working non-stop to create this impossible magic that we're not capable of! On top of that, we don't even get paid!"
     Player: "This sounds almost like what had happened in Solalun! He was using them for harvesting food."
-    Crevan: "That's because they are greedy soulless creatures! 
+    Crevan: "That's because they are greedy soulless creatures! They will stop at nothing to get what they want even if that means destroying everything 
+    in their path. We are too tired to protest and continue our trade in the secret passages from this. You must help us! We cannot keep pushing our 
+    bodies like this! We will eventually collapse!
+    Player: "Tell me where the batch of potions is."
+    Crevan: "There are three pathways in Dark Tunnels. The first one goes underneath the tunnel where you walk inside an old tree trunk. There you will 
+    find the first potion that is red known as our health potion. The second tunnel is the area where you will go on top of the trees, here you will find 
+    the second potion that is blue known as our magic potion. The final path is the highest point of the trees close to the sky this is our final potion 
+    resting place of the last potion that is gold that is known as our soul potion. Find them and contaminate them they cannot use what is spoiled. Here 
+    is the special magic that I've been saving to neutralize potions that are _no-good_. If you catch my drift."
+
+Crevan hands the player a magic pouch to use on the potions.
+
+After the player finds all the potion pots and contaminates them Crevan will be waiting for the player at the end of the level dialogue:
+
+    Crevan: "Thanks. I have been wanting to destroy their plans for a while now. Please take this Crystal key, I'm sure it will help you along the way."
 
 ### 4. Misty Grove
 
