@@ -294,8 +294,26 @@ The player reaches the other side of the forest of the Lunar time to meet the si
       creatures as well."
       Player: "I wasn't born a dragon in my old life! I was reincarnated to be one from Luella's attendant, Light. Please, let me help you! Arpi said 
       that (___) is on his way to destroy and harvest the rest of the forest by force."
-      Ayla: "T-That's impossible! There's no way an attendant--perhaps I was too doubtful of their power? Either way, I cannot allow you to disrupt what's going on. I must be 
+      Ayla: "T-That's impossible! There's no way an attendant--perhaps I was too doubtful of their power? Either way, I cannot allow you to disrupt 
+      what's going on. I must protect the rest of us from turning into those monsters."
+      Player: "Ayla please, I can get rid of those monsters if you just trust me like your sister. They are going to try and harvest your resources with 
+      a machine if you don't stop it."
+      Ayla: "What machine? I knew they were trying to distort some of the lunar creatures for their own legion but, I had...perhaps they have done this 
+      as a diversion. Tell me more about what has happened to the solar side. Don't hold your tongue."
+      Player: "The creatures were being controlled by a magical device around their neck to harvest food and resources in the land for (____). While 
+      they were forcing the animals to toil and harvest they had created a machine to speed up the process. If this machine would have been around it 
+      would have destroyed the forest! That's why I'm begging you to let me help you. I know you don't trust me but, if I can keep pushing the Unknown 
+      back maybe I have a chance at saving Luella."
+      Ayla: "Your words mean nothing to me, dragon. Only your actions...Very well, I will allow you to stop this madness because to tell you the truth, I 
+      don't think I can hold up this forcefield much longer. Also, if my sister trusts you then who am I to distrust her opinion. Free the lunar 
+      creatures from this device. I trust that you know how to destroy it, don't you?"
+      Player: "Yes, Ayla."
+      Ayla: "Good. I'm counting on you. Once that machine is destroyed I will come with you to find this leader to give him a piece of my mind."
 
+After the player frees the lunar creatures and destroys the machine dialogue: 
+
+
+      
 
 
 ### 3. Dark Tunnels
