@@ -263,14 +263,13 @@ Character dialogue between the player and Arpi:
 After the player releases the solar animals and they return to Arpi:
 
     Arpi: "Wonderful work! I couldn't have done this without you, (_____)! Now that all the creatures have been released and I had time to come up 
-    with a 
-    plan we can finally execute it with you being the main source to destroy that wretched machine."
+    with a plan we can finally execute it with you being the main source to destroy that wretched machine."
 
 ****Needs to work on plan for destroying the machine*****
 
 After the player destroys the machine:
 
-      random solar creature: "The evil chains of the Unknown has been broken! We are no longer slaves to (___)! This calls for a celebration!"
+      Random solar creature: "The evil chains of the Unknown has been broken! We are no longer slaves to (___)! This calls for a celebration!"
       Everyone: "Horray! Horray for (____) for breaking our chains! We're now free!!"
       Player: "Aw, guys you shouldn't! It's nothing really."
       Arpi: "You are brave as you are humble, dragon. (_____) is right, we may be free however, the reign of the Unknown still looms in the world. (____) 
@@ -312,10 +311,35 @@ The player reaches the other side of the forest of the Lunar time to meet the si
 
 After the player frees the lunar creatures and destroys the machine dialogue: 
 
+      Ayla: "You have proved my doubts wrong about you. I'm honored that you had helped me and the lunar creatures of Solalun as well as the solar 
+      creatures. Now, let us find this (_____) and take him down!"
 
+The player and Ayla reach the end of the forest to see nothing but smog vanish in the air with only heavy footsteps left in the ground dialogue:
+
+      Player: "He's gone!"
+      Ayla: "That cowardly monster has fleed the scene after causing chaos here?"
+      Arpi: "That's how that lunkhead operates! He intimidates everyone to do their bidding before running away. After he had found out he couldn't 
+      control us anymore he high-tailed out of there afterward. He knew I was on his trail."
+      Ayla: "Arpi! It's good to see that you're doing well. The dragon had told me all that had happened! I wish I could have come sooner but, I had to 
+      stay and protect the lunar creatures with my forcefield."
+      Arpi: "I understand, you had to do what was needed. (____) has succeeded yet again, I think they will be the force to stop the Unknown. It won't be 
+      easy for sure. We even have Delinda back!"
+      Ayla: "Delinda returned? I had thought she had vanished with the others!"
+      Arpi: "So have I but, this is a good sign that our days of uncertainty will be over as long as we have (_____) on our side. (_______) we want to 
+      thank you for everything you have done. Solalun would have been obliterated if you hadn't come along."
+      Ayla: "You have not only saved Solalun but, my sister from being captured and restoring my faith. For this, I think it's best to give you this 
+      crystal key I was guarding against the Unknown. This key will be useful to get out of the Terra Realm. The creatures of the lands have protected 
+      them to stop more Unknown from coming in."
+      Player: "Is there more crystal keys?"
+      Ayla: "There are five crystal keys in each realm of Luella. You must obtain them all in order to open up the gate to the next realm."
+      Player: "How many realms are there?"
+      Ayla: "There are four realms in total in the world of Luella. There are the Terra, Sky, Aqua, and Inferno realms. Each realm has five sub-realms 
+      such as this place."
+      Arpi: "But remember (_____), if you ever get lost or confused be sure to look at your menu guide for help. Until then, we both wish you the best on 
+      your journey."
       
-
-
+The player leaves Solalun to the next sub-realm making their way through the trees that are shined by the moon's light before arriving in Dark Tunnels.
+      
 ### 3. Dark Tunnels
 ![Dark Tunnel Forest Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Forest%20Tunnel.jpg)
 This is the crossing area from Solalun Forest to get to Misty Grove this world is much darker filled with thick and dense trees where creatures that dwell in the tunnels come out to hunt and find territory. 
