@@ -192,9 +192,11 @@ Shady Crystals is the start where your player begins their journey where they wi
 Dialogue of the player and Delinda when first arriving:
 
 The screen is in black for a few seconds.
+
     Player: "Ow! Mmm...I swear I have a knack for getting hit on the head with everything imaginable..."
     Delinda: "Y-You're here!"
     Player: "Here? Where here?"
+
 The screen fades to the view of Shady Crystals with Delinda standing over the player: 
 
     Player: "Are you...Delinda?"
@@ -342,23 +344,35 @@ The player leaves Solalun to the next sub-realm making their way through the tre
       
 ### 3. Dark Tunnels
 ![Dark Tunnel Forest Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Forest%20Tunnel.jpg)
-The pathway between Solalun and Misty Grove where thick trees intertwine with each other to form an unusual environment that is perfect for those who prefer to dwell in the dark without the light of the moon. Here the player will meet Creven a fox-like creature who is seen scribbling on a stone tablet with ink muttering to himself.
+The pathway between Solalun and Misty Grove where thick trees intertwine with each other to form an unusual environment that is perfect for those who prefer to dwell in the dark without the light of the moon. Here the player will meet Crevan a fox-like creature who is seen scribbling on a stone tablet with ink muttering to himself.
 Player dialogue with Crevevn who doesn't notice the player entirely as his back is turned against them and they only hear footsteps:
 
-    Creven: "Hear, hear! (___) has done an excellent job by not destroying our tunnels with us allowing us to give a portion of our magic to him in order 
+    Crevan: "Hear, hear! (___) has done an excellent job by not destroying our tunnels with us allowing us to give a portion of our magic to him in order 
     to spare our lives! For he has done a fine job! He and his crew take over our home and stop our potion-making business and trade to fatten himself up 
     more and to be immune to certain spells. How glorious!"
     Player: "..."
-    Creven: "I say, what are you doing standing around here for? Can't you see that I'm brooding as I write down history for us? Don't give me a pout, 
+    Crevan: "I say, what are you doing standing around here for? Can't you see that I'm brooding as I write down history for us? Don't give me a pout, 
     you know it had to be done."
     Player: "Who are you exactly referring to?"
-    Creven: "You fool! Can't you--!"
+    Crevan: "You fool! Can't you--!"
 
-Creven turns around to see the player standing behind him. 
+Crevan turns around to see the player standing behind him. 
 
-    Creven: "A-A-A dragon!? Here?! Alive!? This is impossible!"
+    Crevan: "A-A-A dragon!? Here?! Alive!? This is impossible!"
     Player: "...So I keep hearing again and again."
-    Creven: "You must excuse my manners for I have not slept in days. I have been 
+    Crevan: "You must excuse my manners for I have not slept in days. I have been busy keeping track of what's going on by recording everything that I 
+    see for our history. I would never imagine a dragon would return to Luella not after the war broke out and their disappearances showed signs of the 
+    world slipping into darkness!"
+    Player: "You seem nervous, are you alright?" 
+    Crevan: "Nervous is just the surface of it. I have done a terrible thing, I had made a deal with those monsters in order to save my hide and our 
+    home. I really didn't see any way around it! I was only doing what I had felt was necessary to protect us! I had even convinced myself that maybe 
+    they would keep their word and not use us for their own selfish purposes but, I was wrong. They halted our potion-making business and trade with the 
+    other Terra Realms and forced us to make potions for their leader (___) so he could become stronger. Actually, I take that back! We had new orders in 
+    a meeting before you came here of (___) wanting us to make a big batch of potions to become invincible! How in the world can we make a potion that 
+    strong?! We are not gods but, they don't listen. I'm sure he just blabs on how we're supposed to know what we're doing to his crew! So, he has wants 
+    us to keep working non-stop to create this impossible magic that we're not capable of! On top of that, we don't even get paid!"
+    Player: "This sounds almost like what had happened in Solalun! He was using them for harvesting food."
+    Crevan: "That's because they are greedy soulless creatures! 
 
 ### 4. Misty Grove
 
