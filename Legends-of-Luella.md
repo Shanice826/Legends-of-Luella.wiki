@@ -579,10 +579,14 @@ After the player defeats all of the monsters and collects the rainbow stones:
 
 The player crosses the Rainbow Bridge to find themselves enveloped in clouds of orange, blue, and pink with lightning striking all around with a cloud tornado twirling in the distance. The inhabitants here while understands magic prefer to engage in science by experimenting with the power of electricity and wind to study the mysterious tornado.
 
-The player approaches Celino
+The player approaches Celino, a young gray unicorn tinkering around with the machine before it explodes in his face.
+   
+     Celino: "Blasted machine! Nothing has worked properly since that mage has tampered with it! 
 
 
 ## Nova Tears
+
+The rainy part of the Sky Realm where skies are a mixture of blue and purple with the moon floating in the background 
 
 
 ## Diamond Heaven
