@@ -425,7 +425,7 @@ The player enters a world where the skies are a brilliant blue with cool crisp w
     undoing their damage. I know I would be."
     Player: "They have a lot to pay for! I have been on the run looking for Azibo, have you seen him?"
     Leola: "Ha ha! Yes, he's towards the end of the grasslands doing what he does best, gloating in his perceived success. I would pay money to see the 
-    look on his face when you face him. Is he going to be in a real disappointment. I would be careful though, I have heard that he may be planning 
+    look on his face when you face him. He is going to be in a real disappointment. I would be careful though, I have heard that he may be planning 
     something when you face him.
     Player: "Gotcha, I think I'm going to head after him."
     Leola: "In an open terrain such as this? That would be dangerous. There is a hidden path that's blocked by some trees that should keep you out of 
@@ -470,6 +470,24 @@ Azibo's body turns into mist and he is seen no more.
 ### 6. Vester's Castle
 
 ![Example of the interior design of Vester's Castle.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Interior%20Castle%20Inside.jpg)
+
+This is the final place that the player will head to face the final boss of the Terra Realm, Vester. A guardian who is known for his peaceful outlook, love of nature, and harmony who is turned into a monster that the player must face and free from the Unknown's mental clutches. Delinda the leader of the dragons will be by the castle gates to greet the player to explain what has happened.
+
+Player dialogue and Delinda's:
+
+        Delinda: "(_____) you've finally made it! I was a bit worried that something may have happened to you."
+        Player: "Yeah! The creatures had given me Crystal keys along the way. They had said it could be used to open the gates to the other realms." 
+        Delinda: "That's important however, there's a small problem that stands in your way."
+        Player: "What is it?"
+        Delinda: "Each gate to other realms needs the power of the dragon guardians to open it. Without them, we cannot leave. Even worse, as I had flown 
+        across the skies towards Vester's castle I had seen him but, he was not himself. Something about his was different about him, he did not look the 
+        same it had looked like the Unknown had infected him distorting his body and mind."
+        Player: "It must be a magical device that's controlling him and turned his body that way. That's what has been happening to the other creatures 
+        that I had rescued. I guess that's what Azibo had meant when he had told me about a dragon friend over the mountains would be expecting me."
+        Delinda: "So, it seems that the other guardians didn't disappear they have been corrupted against their will. (____) you must face Vester and 
+        save him. You are our only hope."
+ 
+
 
 ## Sky Realm (Element of Air)
 
