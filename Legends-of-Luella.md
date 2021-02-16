@@ -380,7 +380,7 @@ Crevan turns around to see the player standing behind him.
     find the first potion that is red known as our health potion. The second tunnel is the area where you will go on top of the trees, here you will find 
     the second potion that is blue known as our magic potion. The final path is the highest point of the trees close to the sky this is our final potion 
     resting place of the last potion that is gold that is known as our soul potion. Find them and contaminate them they cannot use what is spoiled. Here 
-    is the special magic that I've been saving to neutralize potions that are _no-good_. If you catch my drift."
+    is the special magic that I've been saving to neutralize potions that are no-good. If you catch my drift."
 
 Crevan hands the player a magic pouch to use on the potions.
 
@@ -392,7 +392,18 @@ After the player finds all the potion pots and contaminates them Crevan will be 
 
 ![Swamp Image Placeholder](https://github.com/Shanice826/Legends-of-Luella/blob/main/Swamp%20Area.jpg)
 
-The swamp area of the Terra Realm. This area is dense with thick trees, shrubbery, dead branches of the foggy atmosphere. The folks and species that live here are to themselves and are wary of new visitors but, are wise and dependable. 
+The swamp area of the Terra Realm. This area is dense with thick trees, shrubbery, dead branches of the foggy atmosphere. The folks and species that live here are to themselves and are wary of new visitors but, are wise and dependable. The player will meet Mazin a middle-aged crocodile who emerges from the water to see the player crossing on the rickety bridge.
+
+Player dialogue with Mazin:
+
+   Mazin: "So, the little birds were right the dragons have returned to stop the Unknown yet again. I cannot say that I feel one way or another. Did you 
+   just come from Dark Tunnels?"
+   Player: "Yeah, and Solalun too. They tell me of (___) and how he's been using them for his own personal gain to become powerful. He seems like a 
+   shifty character that's hard to catch."
+   Mazin: "I have heard what has happened to those places. Can't say I'm surprised that Crevan has tried to work out a deal with them, he's always been 
+   the sneaky little fox who had let his greed overshadow his duties. (___) has come here dealing damage as well, though he couldn't catch me because of 
+   my ability to blend in the environment but, 
+
 
 ### 5. Azure Grasslands
 
