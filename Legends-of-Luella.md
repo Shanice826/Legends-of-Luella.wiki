@@ -534,9 +534,9 @@ The player hands Vester the keys before he walks over to the gate in the back of
 
 The element of the air realm a place where inhabitants make their homes out of clouds and live in sub-realms that seem impossible. Dreamy, beautiful, and lofty are a few words to describe the Sky Realm and where the Cloudtor dragons once flew in. The guardian Era rules this world in her palace where she focuses on the magic and intellect of the realm. 
 
-1. Rainbow Bridge
+## Rainbow Bridge
 
-![Example of Rainbow Bridge](https://github.com/Shanice826/Legends-of-Luella/blob/main/Rainbow%20Bridge.jpg)
+![](https://github.com/Shanice826/Legends-of-Luella/blob/main/Resized%20Rainbow%20Bridge.jpg)
 
 This is the bridge that is stretched out from the mountains to the rest of the Sky Realm where white clouds obscure the blue sky over the rainbow bridge that is over the ocean water. Here the player will meet Iris a white bird flying around with another bird talking among each other before noticing the player.
 
@@ -573,36 +573,41 @@ After the player defeats all of the monsters and collects the rainbow stones:
     Iris: "You did it, (___)! While you were doing damage control I had picked up the Crystal Key from the spot I was hiding at. Take it, you obviously 
     deserve it."
 
-2. Dusky Skies
+## Dusky Skies
 
-![Example of Dusky Skies.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Dusky%20Skies%20Example.jpg)
+![](https://github.com/Shanice826/Legends-of-Luella/blob/main/Resized%20Dusky%20Skies.jpg)
 
-3. Diamond Heaven
+The player crosses the Rainbow Bridge to find themselves enveloped in clouds of orange, blue, and pink with lightning striking all around with a cloud tornado twirling in the distance. The inhabitants here while understands magic prefer to engage in science by experimenting with the power of electricity and wind to study the mysterious tornado.
 
-![](https://github.com/Shanice826/Legends-of-Luella/blob/main/Starry%20Heaven.jpg)
+The player approaches Celino
 
-4. Nova Tears
 
-![Example of Nova Tears](https://github.com/Shanice826/Legends-of-Luella/blob/main/Nova%20Tears%20Example.jpg)
+## Nova Tears
 
-5. Serenity Brillance
+
+## Diamond Heaven
+
+
+
+## Serenity Brillance
 
 ![Example of Serenity Brillance.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Serenity%20Brillance.jpg)
 
 
-6. The palace of Era
+## The palace of Era
 
 
-## Aqua Realm 
+# Aqua Realm 
 
 1. Angelic Sea
 
 ![Example picture of Angelic Sea](https://github.com/Shanice826/Legends-of-Luella/blob/main/Angelic%20Sea.jpg)
 
+
 2.
 
 
-3. Frozen Sea
+## Frozen Sea
 
 
 4. 
@@ -613,7 +618,7 @@ After the player defeats all of the monsters and collects the rainbow stones:
 
 6.
 
-## Inferno Realm 
+# Inferno Realm 
 1.
 
 2.
