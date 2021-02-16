@@ -7,13 +7,7 @@ Welcome to the Legends of Luella Wiki page here you will find information about 
 2.  [Gameplay](#Gameplay-)
 3.  [Your Character](#Your-Character)
 4.  [Worlds of Luella](#Worlds-of-Luella)
-5.  [Rebirth Realm](#Rebirth-Realm)
-6.  [Shady Crystals](#Shady-Crystals)
-7.  [Solalun Forest](#Solalun-Forest)
-8.  [Dark Tunnels](#Dark-Tunnels)
-9.  [Misty Grove](#Misty-Grove)
-10. [Azure Grasslands](#Azure-Grasslands)
-11. [Vesters Castle](#Vesters-Castle)
+5.  [Terra Realm](#Terra-Realm)
   
 
 #  The Story of Luella
@@ -53,7 +47,7 @@ The player can play as their very own dragon! The dragon will come in grayscale 
 
 ## Rebirth Realm 
 
-![Rebirth Realm Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Rebirth%20Realm%20Example.PNG)
+![](https://github.com/Shanice826/Legends-of-Luella/blob/main/Resized%20Rebirth%20Realm.png)
 
 This is where the player will meet the goddess's arch-attendant Light. Here he will explain to the player what's going on with the world, let the player create their character, stats and powers. Light will also teach the player how to move around in the game, what to collect and how to fight in combat. Once the tutorial is over Light will then tell the player to exit through the water portal where he will send him to Delinda in Shady Crystals. 
 
@@ -185,7 +179,7 @@ If the player chooses 'no':
 
 After the creation of the player's dragon is on the screen Light will then instruct the player with the basic gameplay of Luella. Showing them how to move around the map, how to fight, and use basic magic skills. He will also explain HP, MP, and power trees before sending the player to the next world which is in Shady Crystals to meet Delinda, the leader of the dragon guardians. 
      
-# Terra Realm (Element of Earth)
+# Terra Realm 
 This realm is known to be peaceful where a variety of visitors would come to explore its vast scenery and creatures. This place was once guarded by the dragon Vester who tended to the beauty, well-being, and peaceful state that it is known to be. 
 
 ## Shady Crystals
@@ -349,7 +343,8 @@ The player and Ayla reach the end of the forest to see nothing but smog vanish i
 The player leaves Solalun to the next sub-realm making their way through the trees that are shined by the moon's light before arriving in Dark Tunnels.
       
 ## Dark Tunnels
-![Dark Tunnel Forest Example](https://github.com/Shanice826/Legends-of-Luella/blob/main/Forest%20Tunnel.jpg)
+![](https://github.com/Shanice826/Legends-of-Luella/blob/main/Resized%20Dark%20Tunnels.jpg)
+
 The pathway between Solalun and Misty Grove where thick trees intertwine with each other to form an unusual environment that is perfect for those who prefer to dwell in the dark without the light of the moon. Here the player will meet Crevan a fox-like creature who is seen scribbling on a stone tablet with ink muttering to himself.
 Player dialogue with Crevevn who doesn't notice the player entirely as his back is turned against them and they only hear footsteps:
 
@@ -396,7 +391,7 @@ After the player finds all the potion pots and contaminates them Crevan will be 
 
 ## Misty Grove
 
-![Swamp Image Placeholder](https://github.com/Shanice826/Legends-of-Luella/blob/main/Swamp%20Area.jpg)
+![](https://github.com/Shanice826/Legends-of-Luella/blob/main/Resized%20Misty%20Grove.jpg)
 
 The swamp area of the Terra Realm. This area is dense with thick trees, shrubbery, dead branches of the foggy atmosphere. The folks and species that live here are to themselves and are wary of new visitors but, are wise and dependable. The player will meet Mazin a middle-aged crocodile who emerges from the water to see the player crossing on the rickety bridge.
 
@@ -421,8 +416,7 @@ The dialogue after the player has found all of the swamp creatures:
 
 ## Azure Grasslands
 
-
-![Grassland example with mountain for Vester's castle.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Grassland%20with%20Mountain%20for%20Vester%20Castle.jpg)
+![](https://github.com/Shanice826/Legends-of-Luella/blob/main/Resized%20Azure%20Grasslands.jpg)
 
 The player enters a world where the skies are a brilliant blue with cool crisp winds blowing in the grass. Here is an open environment where animals roam free to explore the mountains in the distances and enjoy the sunshine with cirrus clouds floating by. Here the player will find Leola a mountain lion chained against her will inside of a cage guarded by some Unknown guards. Once free, Leola will start a dialogue with the player:
 
@@ -476,7 +470,7 @@ Azibo's body turns into mist and he is seen no more.
 
 ## Vester's Castle
 
-![Example of the interior design of Vester's Castle.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Interior%20Castle%20Inside.jpg)
+![](https://github.com/Shanice826/Legends-of-Luella/blob/main/Resized%20Vesters%20Castle.jpg)
 
 This is the final place that the player will head to face the final boss of the Terra Realm, Vester. A guardian who is known for his peaceful outlook, love of nature, and harmony who is turned into a monster that the player must face and free from the Unknown's mental clutches. Delinda the leader of the dragons will be by the castle gates to greet the player to explain what has happened.
 
