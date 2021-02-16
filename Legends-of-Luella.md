@@ -12,7 +12,7 @@ Welcome to the Legends of Luella Wiki page here you will find information about 
 7.  [Solalun Forest](#Solalun-Forest)
 8.  [Dark Tunnels](#Dark-Tunnels)
 9.  [Misty Grove](#Misty-Grove)
-10. [Azure Grasslands](#Azure-Grasslands]
+10. [Azure Grasslands](#Azure-Grasslands)
 11. [Vesters Castle](#Vesters-Castle)
   
 
@@ -421,6 +421,7 @@ The dialogue after the player has found all of the swamp creatures:
 
 ## Azure Grasslands
 
+
 ![Grassland example with mountain for Vester's castle.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Grassland%20with%20Mountain%20for%20Vester%20Castle.jpg)
 
 The player enters a world where the skies are a brilliant blue with cool crisp winds blowing in the grass. Here is an open environment where animals roam free to explore the mountains in the distances and enjoy the sunshine with cirrus clouds floating by. Here the player will find Leola a mountain lion chained against her will inside of a cage guarded by some Unknown guards. Once free, Leola will start a dialogue with the player:
@@ -551,6 +552,9 @@ The player hands Vester the keys before he walks over to the gate in the back of
 
 
 6. The palace of (_____)
+
+
+
 
 
 ## Aqua Realm (Element of Water)
