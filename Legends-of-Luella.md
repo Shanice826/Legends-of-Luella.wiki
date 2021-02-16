@@ -8,6 +8,7 @@ Welcome to the Legends of Luella Wiki page here you will find information about 
 3.  [Your Character](#Your-Character)
 4.  [Worlds of Luella](#Worlds-of-Luella)
 5.  [Terra Realm](#Terra-Realm)
+6.  [Sky Realm](#Sky-Realm)
   
 
 #  The Story of Luella
@@ -49,6 +50,8 @@ The player can play as their very own dragon! The dragon will come in grayscale 
 * Dark
 
 # Worlds of Luella
+
+Luella is a world that is composed of four elements for each realm with fire, water, earth, and air that are ruled by dragon guardians to keep order and balance in addition to leading the attacks when a new threat approaches Luella. The world is originally known for its peaceful balance and beauty. The player will be able to explore each realm and its sub-realms in order to fight off the forces of the Unknown.
 
 ## Rebirth Realm 
 
@@ -185,7 +188,7 @@ If the player chooses 'no':
 After the creation of the player's dragon is on the screen Light will then instruct the player with the basic gameplay of Luella. Showing them how to move around the map, how to fight, and use basic magic skills. He will also explain HP, MP, and power trees before sending the player to the next world which is in Shady Crystals to meet Delinda, the leader of the dragon guardians. 
      
 # Terra Realm 
-This realm is known to be peaceful where a variety of visitors would come to explore its vast scenery and creatures. This place was once guarded by the dragon Vester who tended to the beauty, well-being, and peaceful state that it is known to be. 
+This realm is known to be peaceful where a variety of visitors would come to explore its vast scenery and creatures. This place was once guarded by the dragon Vester who tended to the beauty, well-being, and peaceful state that it is known to be. The (_____) dragons used to roam around the Terra Realm helping Vester beautify the realms.
 
 ## Shady Crystals
 
@@ -525,9 +528,9 @@ The player hands Vester the keys before he walks over to the gate in the back of
        challenges. If you get lost or confused please don't forget to use the menu help section. We will meet again." 
          
  
+# Sky Realm 
 
-
-# Sky Realm (Element of Air)
+The element of the air realm a place where inhabitants make their homes out of clouds and live in sub-realms that seem impossible. Dreamy, beautiful, and lofty is a few words to describe the Sky Realm and where the Cloudtor dragons once flew in. The guardian Era rules this world in her palace where she focuses on the magic and intellect of the realm. 
 
 1. Rainbow Bridge
 
@@ -550,13 +553,10 @@ The player hands Vester the keys before he walks over to the gate in the back of
 ![Example of Serenity Brillance.](https://github.com/Shanice826/Legends-of-Luella/blob/main/Serenity%20Brillance.jpg)
 
 
-6. The palace of (_____)
+6. The palace of Era
 
 
-
-
-
-## Aqua Realm (Element of Water)
+## Aqua Realm 
 
 1. Angelic Sea
 
@@ -565,7 +565,7 @@ The player hands Vester the keys before he walks over to the gate in the back of
 2.
 
 
-3.
+3. Frozen Sea
 
 
 4. 
