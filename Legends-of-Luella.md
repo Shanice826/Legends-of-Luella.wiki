@@ -4,7 +4,7 @@
 Welcome to the Legends of Luella Wiki page here you will find information about the gameplay, mechanics, storyline, and other features that will be added in the future! Feel free to use this page as a reference. This wiki is best viewed on laptops and desktops.
 # Table of Contents
 1.  [The Story of Luella](#The-Story-of-Luella)
-2.  [Gameplay](#Gameplay-)
+2.  [The Gameplay](#The-Gameplay)
 3.  [Your Character](#Your-Character)
 4.  [Worlds of Luella](#Worlds-of-Luella)
 5.  [Terra Realm](#Terra-Realm)
@@ -13,9 +13,14 @@ Welcome to the Legends of Luella Wiki page here you will find information about 
 #  The Story of Luella
 Luella is a world that is the home to many different creatures and realms all ruled and protected by the goddess Luella who had kept everything in balance from the once loathsome, tyrannical, and lustful legion of the God Ormarr who desired to possess her world. In order to stop the threat and to protect her world, the goddess had created a species known as dragons to be the sole guardians of Luella blessing them with magical talents from their breath and the ability to fly. For many years dragons had fought against the legion to return to balance forcing the god Ormarr to his domain not to heard from again with Elaria becoming safe. Luella's most powerful dragons had become the elders of the realms with the sole leader Delinda to teach the new generations of dragons of their past. However, 3,000 years later the balance had been tipped starting with the goddess Luella disappearing leaving the world open to hostile enemies taking over. The strongest guardian dragons had set off to find the goddess but none have returned leaving only the aging Delinda to fend off the Unknown legion off. 
 Delinda being the leader realized that she could not hold off the new threat retreated to the underground cave known as, Shady Crystals while the hostile legion overtook the world, Luella. The other dragons that tried to fight without their guardian elders ended up disappearing or dying for their cause leaving the other creatures to try to preserve their homes but realized they couldn't hold the unknown legion off. They ended up resorting to hiding or making deals with the unknown legion's bosses to save their lives. Seeing the mass destruction Luella's attendant Light had created a plan with the other attendants to summon a soul to make a special dragon stop their world from dwindling into chaos. 
-# Gameplay 
+# The Gameplay 
 The Legends of Luella is a 2D game where players can play as their own dragon to fight against the threat of the Unknown with their choice of powers and abilities. Players will also have the ability to customize their dragon with their color choice and have the option to have a pet to follow them on their adventure throughout the worlds of Luella, Dreatiros, and the Unknown. The player will start in the world known as Rebirth Realm where they will begin their journey with learning the basic fundamentals of the game from one of the goddesses ’ attendants, Light. There Light will explain to the player their past and the current state of the world.
-After the tutorial session Light will then teleport the player to Shady Crystals where they will meet the dragon guardian leader, Delinda. 
+There are a few things that players must keep in mind when playing this game:
+
+* Crystal keys - These are the items that the inhabitants of each sub-realm will give the player after completing the level and freeing the other creatures. There are five in each sub-realm that is needed to go to the next realm.
+* Hearts - This will heal your character's hit points along the way. Be sure to check all around to see if there isn't any hiding.
+* Orbs - This will regenerate your magic points. As the hearts be sure to check everywhere to make sure there isn't any hiding around.
+
 # Your Character
 The player can play as their very own dragon! The dragon will come in grayscale so they may customize the colors of your desire to make the hero or heroine they desire to be. Each dragon type has its own unique stats based upon its strength, defense, intellect, wisdom, and agility. The player may also choose where they want to allocate starter stats as well. Power type of abilities is not restricted by the type of dragon the player chooses. 
 ## Types of Dragons
